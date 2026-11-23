@@ -1,5 +1,5 @@
 {
-  "updated": "16.11.2026 13:16",
+  "updated": "23.11.2026 15:35",
   "note": "נתונים מסניף כרמיאל",
   "stores": {
     "tivtaam": "010",
@@ -234,16 +234,6 @@
             "qty": "1.00"
           },
           {
-            "name": "אנטריקוט עגל טרי ללא עצם",
-            "manufacturer": "לא ידוע",
-            "item_code": "6188283",
-            "price": "169.90",
-            "unit_price": "169.90",
-            "unit": "1קילוגרם",
-            "is_weighted": true,
-            "qty": "1.00"
-          },
-          {
             "name": "אסאדו על האש במשקל מניה",
             "manufacturer": "לא ידוע",
             "item_code": "6217783",
@@ -269,16 +259,6 @@
             "item_code": "6833198",
             "price": "149.90",
             "unit_price": "149.90",
-            "unit": "1קילוגרם",
-            "is_weighted": true,
-            "qty": "1.00"
-          },
-          {
-            "name": "רוטפליש בקר טרי",
-            "manufacturer": "לא ידוע",
-            "item_code": "7290001581063",
-            "price": "139.90",
-            "unit_price": "139.90",
             "unit": "1קילוגרם",
             "is_weighted": true,
             "qty": "1.00"
@@ -319,6 +299,26 @@
             "item_code": "7290005571596",
             "price": "129.90",
             "unit_price": "129.90",
+            "unit": "1קילוגרם",
+            "is_weighted": true,
+            "qty": "1.00"
+          },
+          {
+            "name": "אנטריקוט בקר עע טרי",
+            "manufacturer": "לא ידוע",
+            "item_code": "7290008442053",
+            "price": "169.00",
+            "unit_price": "169.00",
+            "unit": "1קילוגרם",
+            "is_weighted": true,
+            "qty": "1.00"
+          },
+          {
+            "name": "פילה עגל טרי",
+            "manufacturer": "לא ידוע",
+            "item_code": "7290008834810",
+            "price": "274.90",
+            "unit_price": "274.90",
             "unit": "1קילוגרם",
             "is_weighted": true,
             "qty": "1.00"
@@ -716,16 +716,6 @@
             "qty": "1.00"
           },
           {
-            "name": "שינקן פולני",
-            "manufacturer": "לא ידוע",
-            "item_code": "6217530",
-            "price": "145.00",
-            "unit_price": "145.00",
-            "unit": "1קילוגרם",
-            "is_weighted": true,
-            "qty": "1.00"
-          },
-          {
             "name": "פסטרמה הונגרית במשקל",
             "manufacturer": "לא ידוע",
             "item_code": "6217738",
@@ -1068,41 +1058,11 @@
             "qty": "1.00"
           },
           {
-            "name": "נקניקיות וינר חדש פרדי מניה",
-            "manufacturer": "לא ידוע",
-            "item_code": "6217950",
-            "price": "89.00",
-            "unit_price": "89.00",
-            "unit": "1קילוגרם",
-            "is_weighted": true,
-            "qty": "1.00"
-          },
-          {
-            "name": "קבנוס במשקל בואקום",
-            "manufacturer": "לא ידוע",
-            "item_code": "6218261",
-            "price": "95.00",
-            "unit_price": "95.00",
-            "unit": "1קילוגרם",
-            "is_weighted": true,
-            "qty": "1.00"
-          },
-          {
             "name": "נקניקיות עוף לילדים מניה",
             "manufacturer": "לא ידוע",
             "item_code": "6218643",
             "price": "45.00",
             "unit_price": "45.00",
-            "unit": "1קילוגרם",
-            "is_weighted": true,
-            "qty": "1.00"
-          },
-          {
-            "name": "נקניקיות פרנקפורטר",
-            "manufacturer": "לא ידוע",
-            "item_code": "6219510",
-            "price": "55.00",
-            "unit_price": "55.00",
             "unit": "1קילוגרם",
             "is_weighted": true,
             "qty": "1.00"
@@ -1533,16 +1493,6 @@
             "name": "נקניק קרמלובסקייה מניה",
             "manufacturer": "לא ידוע",
             "item_code": "6219114",
-            "price": "169.00",
-            "unit_price": "169.00",
-            "unit": "1קילוגרם",
-            "is_weighted": true,
-            "qty": "1.00"
-          },
-          {
-            "name": "נקניק זרניסטיה מניה",
-            "manufacturer": "לא ידוע",
-            "item_code": "6219138",
             "price": "169.00",
             "unit_price": "169.00",
             "unit": "1קילוגרם",
@@ -2446,6 +2396,16 @@
             "qty": "1.00"
           },
           {
+            "name": "בולגרית מסורתית 16% במשקל",
+            "manufacturer": "לא ידוע",
+            "item_code": "2385431",
+            "price": "60.00",
+            "unit_price": "60.00",
+            "unit": "1קילוגרם",
+            "is_weighted": true,
+            "qty": "1.00"
+          },
+          {
             "name": "בולגרית מעודנת 24% גד במשקל",
             "manufacturer": "לא ידוע",
             "item_code": "2385455",
@@ -2661,16 +2621,6 @@
             "item_code": "4135324",
             "price": "62.00",
             "unit_price": "62.00",
-            "unit": "1קילוגרם",
-            "is_weighted": true,
-            "qty": "1.00"
-          },
-          {
-            "name": "גבינה צפתית מעודנת 5% במשקל",
-            "manufacturer": "לא ידוע",
-            "item_code": "4136291",
-            "price": "83.00",
-            "unit_price": "83.00",
             "unit": "1קילוגרם",
             "is_weighted": true,
             "qty": "1.00"
@@ -2991,16 +2941,6 @@
             "item_code": "6195050",
             "price": "86.90",
             "unit_price": "86.90",
-            "unit": "1קילוגרם",
-            "is_weighted": true,
-            "qty": "1.00"
-          },
-          {
-            "name": "נקניקיות גבינה בוואקום במשקל מניה",
-            "manufacturer": "לא ידוע",
-            "item_code": "6218100",
-            "price": "89.00",
-            "unit_price": "89.00",
             "unit": "1קילוגרם",
             "is_weighted": true,
             "qty": "1.00"
@@ -3934,6 +3874,16 @@
             "qty": "1.00"
           },
           {
+            "name": "כבד הודו",
+            "manufacturer": "",
+            "item_code": "7290000017104",
+            "price": "17.90",
+            "unit_price": "17.9000",
+            "unit": "ק\"ג",
+            "is_weighted": true,
+            "qty": "1.00"
+          },
+          {
             "name": "נתחי חזה הודו",
             "manufacturer": "",
             "item_code": "7290000017114",
@@ -3964,11 +3914,21 @@
             "qty": "1.00"
           },
           {
-            "name": "קוטלט הודו רובין",
+            "name": "שוק הודו טרי",
             "manufacturer": "",
-            "item_code": "768",
-            "price": "139.00",
-            "unit_price": "139.0000",
+            "item_code": "7290000017102",
+            "price": "31.90",
+            "unit_price": "31.9000",
+            "unit": "ק\"ג",
+            "is_weighted": true,
+            "qty": "1.00"
+          },
+          {
+            "name": "קוטלט הודו",
+            "manufacturer": "",
+            "item_code": "783",
+            "price": "179.00",
+            "unit_price": "179.0000",
             "unit": "ק\"ג",
             "is_weighted": true,
             "qty": "1.00"
@@ -4009,6 +3969,16 @@
             "item_code": "7290000017100",
             "price": "32.90",
             "unit_price": "32.9000",
+            "unit": "ק\"ג",
+            "is_weighted": true,
+            "qty": "1.00"
+          },
+          {
+            "name": "כנפיים הודו",
+            "manufacturer": "",
+            "item_code": "7290000017103",
+            "price": "14.90",
+            "unit_price": "14.9000",
             "unit": "ק\"ג",
             "is_weighted": true,
             "qty": "1.00"
@@ -4059,6 +4029,16 @@
             "item_code": "826",
             "price": "149.00",
             "unit_price": "149.0000",
+            "unit": "ק\"ג",
+            "is_weighted": true,
+            "qty": "1.00"
+          },
+          {
+            "name": "שווארמה הודו צועני",
+            "manufacturer": "",
+            "item_code": "7290000001206",
+            "price": "135.00",
+            "unit_price": "135.0000",
             "unit": "ק\"ג",
             "is_weighted": true,
             "qty": "1.00"
@@ -4176,6 +4156,16 @@
             "qty": "1.00"
           },
           {
+            "name": "אוסובוקו עגל",
+            "manufacturer": "",
+            "item_code": "17213",
+            "price": "69.90",
+            "unit_price": "69.9000",
+            "unit": "ק\"ג",
+            "is_weighted": true,
+            "qty": "1.00"
+          },
+          {
             "name": "זנב עגל טרי",
             "manufacturer": "",
             "item_code": "17219",
@@ -4191,6 +4181,16 @@
             "item_code": "17227",
             "price": "109.90",
             "unit_price": "109.9000",
+            "unit": "ק\"ג",
+            "is_weighted": true,
+            "qty": "1.00"
+          },
+          {
+            "name": "סרוולד בקר פרימיום",
+            "manufacturer": "",
+            "item_code": "7290000000466",
+            "price": "189.00",
+            "unit_price": "189.0000",
             "unit": "ק\"ג",
             "is_weighted": true,
             "qty": "1.00"
@@ -4256,11 +4256,31 @@
             "qty": "1.00"
           },
           {
+            "name": "שייטל בקר טרי",
+            "manufacturer": "",
+            "item_code": "17248",
+            "price": "109.90",
+            "unit_price": "109.9000",
+            "unit": "ק\"ג",
+            "is_weighted": true,
+            "qty": "1.00"
+          },
+          {
             "name": "אנטריקוט בקר מופשר מ",
             "manufacturer": "",
             "item_code": "7290000017260",
             "price": "119.90",
             "unit_price": "119.9000",
+            "unit": "ק\"ג",
+            "is_weighted": true,
+            "qty": "1.00"
+          },
+          {
+            "name": "בקר בנוסח סצואן",
+            "manufacturer": "",
+            "item_code": "16080",
+            "price": "109.00",
+            "unit_price": "109.0000",
             "unit": "ק\"ג",
             "is_weighted": true,
             "qty": "1.00"
@@ -4276,9 +4296,59 @@
             "qty": "1.00"
           },
           {
+            "name": "חזה עגל",
+            "manufacturer": "",
+            "item_code": "17222",
+            "price": "49.90",
+            "unit_price": "49.9000",
+            "unit": "ק\"ג",
+            "is_weighted": true,
+            "qty": "1.00"
+          },
+          {
             "name": "כתף בקר",
             "manufacturer": "",
             "item_code": "1371",
+            "price": "119.00",
+            "unit_price": "119.0000",
+            "unit": "ק\"ג",
+            "is_weighted": true,
+            "qty": "1.00"
+          },
+          {
+            "name": "סטייק אנטריקוט טרי",
+            "manufacturer": "",
+            "item_code": "7290000017265",
+            "price": "149.90",
+            "unit_price": "149.9000",
+            "unit": "ק\"ג",
+            "is_weighted": true,
+            "qty": "1.00"
+          },
+          {
+            "name": "נשנושי אסאדו אנגוס ל",
+            "manufacturer": "",
+            "item_code": "7290000499132",
+            "price": "119.90",
+            "unit_price": "119.9000",
+            "unit": "ק\"ג",
+            "is_weighted": true,
+            "qty": "1.00"
+          },
+          {
+            "name": "אנטריקוט עגלה עם עצם",
+            "manufacturer": "",
+            "item_code": "17252",
+            "price": "119.90",
+            "unit_price": "119.9000",
+            "unit": "ק\"ג",
+            "is_weighted": true,
+            "qty": "1.00"
+          },
+          {
+            "name": "אסאדו עגל",
+            "manufacturer": "",
+            "item_code": "16127",
             "price": "119.00",
             "unit_price": "119.0000",
             "unit": "ק\"ג",
@@ -4301,6 +4371,16 @@
             "item_code": "1177",
             "price": "95.00",
             "unit_price": "95.0000",
+            "unit": "ק\"ג",
+            "is_weighted": true,
+            "qty": "1.00"
+          },
+          {
+            "name": "סינטה ברשת",
+            "manufacturer": "",
+            "item_code": "7290000001450",
+            "price": "169.00",
+            "unit_price": "169.0000",
             "unit": "ק\"ג",
             "is_weighted": true,
             "qty": "1.00"
@@ -4366,6 +4446,26 @@
             "qty": "1.00"
           },
           {
+            "name": "בשר עגל צעיר עם עצם",
+            "manufacturer": "",
+            "item_code": "17256",
+            "price": "69.90",
+            "unit_price": "69.9000",
+            "unit": "ק\"ג",
+            "is_weighted": true,
+            "qty": "1.00"
+          },
+          {
+            "name": "גולש בקר הונגרי",
+            "manufacturer": "",
+            "item_code": "16032",
+            "price": "99.00",
+            "unit_price": "99.0000",
+            "unit": "ק\"ג",
+            "is_weighted": true,
+            "qty": "1.00"
+          },
+          {
             "name": "בשר עגל מובחר",
             "manufacturer": "",
             "item_code": "17206",
@@ -4401,86 +4501,6 @@
             "item_code": "922",
             "price": "129.00",
             "unit_price": "129.0000",
-            "unit": "ק\"ג",
-            "is_weighted": true,
-            "qty": "1.00"
-          },
-          {
-            "name": "פילה עגל טרי",
-            "manufacturer": "",
-            "item_code": "17617",
-            "price": "229.90",
-            "unit_price": "229.9000",
-            "unit": "ק\"ג",
-            "is_weighted": true,
-            "qty": "1.00"
-          },
-          {
-            "name": "סטייק אנטריקוט פרגוו",
-            "manufacturer": "",
-            "item_code": "7290000053683",
-            "price": "99.90",
-            "unit_price": "99.9000",
-            "unit": "ק\"ג",
-            "is_weighted": true,
-            "qty": "1.00"
-          },
-          {
-            "name": "בקר בנוסח סצואן",
-            "manufacturer": "",
-            "item_code": "16080",
-            "price": "109.00",
-            "unit_price": "109.0000",
-            "unit": "ק\"ג",
-            "is_weighted": true,
-            "qty": "1.00"
-          },
-          {
-            "name": "סטייק אנטריקוט טרי",
-            "manufacturer": "",
-            "item_code": "7290000017265",
-            "price": "149.90",
-            "unit_price": "149.9000",
-            "unit": "ק\"ג",
-            "is_weighted": true,
-            "qty": "1.00"
-          },
-          {
-            "name": "אנטריקוט עגלה עם עצם",
-            "manufacturer": "",
-            "item_code": "17252",
-            "price": "119.90",
-            "unit_price": "119.9000",
-            "unit": "ק\"ג",
-            "is_weighted": true,
-            "qty": "1.00"
-          },
-          {
-            "name": "אסאדו עגל",
-            "manufacturer": "",
-            "item_code": "16127",
-            "price": "119.00",
-            "unit_price": "119.0000",
-            "unit": "ק\"ג",
-            "is_weighted": true,
-            "qty": "1.00"
-          },
-          {
-            "name": "סינטה ברשת",
-            "manufacturer": "",
-            "item_code": "7290000001450",
-            "price": "169.00",
-            "unit_price": "169.0000",
-            "unit": "ק\"ג",
-            "is_weighted": true,
-            "qty": "1.00"
-          },
-          {
-            "name": "בשר עגל צעיר עם עצם",
-            "manufacturer": "",
-            "item_code": "17256",
-            "price": "69.90",
-            "unit_price": "69.9000",
             "unit": "ק\"ג",
             "is_weighted": true,
             "qty": "1.00"
@@ -4529,16 +4549,6 @@
             "name": "צלי בקר ביין",
             "manufacturer": "",
             "item_code": "15974",
-            "price": "129.00",
-            "unit_price": "129.0000",
-            "unit": "ק\"ג",
-            "is_weighted": true,
-            "qty": "1.00"
-          },
-          {
-            "name": "צלי בקר ביין ארוז",
-            "manufacturer": "",
-            "item_code": "16695",
             "price": "129.00",
             "unit_price": "129.0000",
             "unit": "ק\"ג",
@@ -4596,11 +4606,31 @@
             "qty": "1.00"
           },
           {
+            "name": "פילה עגל טרי",
+            "manufacturer": "",
+            "item_code": "17617",
+            "price": "229.90",
+            "unit_price": "229.9000",
+            "unit": "ק\"ג",
+            "is_weighted": true,
+            "qty": "1.00"
+          },
+          {
             "name": "פיקניה ויקטוריה פרגו",
             "manufacturer": "",
             "item_code": "7290000484166",
             "price": "129.90",
             "unit_price": "129.9000",
+            "unit": "ק\"ג",
+            "is_weighted": true,
+            "qty": "1.00"
+          },
+          {
+            "name": "אנטריקוט עגלה עם עצם",
+            "manufacturer": "",
+            "item_code": "17270",
+            "price": "179.90",
+            "unit_price": "179.9000",
             "unit": "ק\"ג",
             "is_weighted": true,
             "qty": "1.00"
@@ -4633,6 +4663,16 @@
             "item_code": "7290000001073",
             "price": "59.00",
             "unit_price": "59.0000",
+            "unit": "ק\"ג",
+            "is_weighted": true,
+            "qty": "1.00"
+          },
+          {
+            "name": "פסטרמה הודו עם אווז",
+            "manufacturer": "",
+            "item_code": "1218",
+            "price": "145.00",
+            "unit_price": "145.0000",
             "unit": "ק\"ג",
             "is_weighted": true,
             "qty": "1.00"
@@ -4698,11 +4738,11 @@
             "qty": "1.00"
           },
           {
-            "name": "פסטרמה הודו פרפר שחו",
+            "name": "בסטורמה ארמנית",
             "manufacturer": "",
-            "item_code": "7290000000633",
-            "price": "89.00",
-            "unit_price": "89.0000",
+            "item_code": "7290000000268",
+            "price": "249.00",
+            "unit_price": "249.0000",
             "unit": "ק\"ג",
             "is_weighted": true,
             "qty": "1.00"
@@ -4848,16 +4888,6 @@
             "qty": "1.00"
           },
           {
-            "name": "פסטרמה הודו פרפר מעו",
-            "manufacturer": "",
-            "item_code": "7290000000640",
-            "price": "89.00",
-            "unit_price": "89.0000",
-            "unit": "ק\"ג",
-            "is_weighted": true,
-            "qty": "1.00"
-          },
-          {
             "name": "קוסטיצה א",
             "manufacturer": "",
             "item_code": "7290000000644",
@@ -4878,16 +4908,6 @@
             "qty": "1.00"
           },
           {
-            "name": "פסטרמה הודו פרפר בגר",
-            "manufacturer": "",
-            "item_code": "1622",
-            "price": "89.00",
-            "unit_price": "89.0000",
-            "unit": "ק\"ג",
-            "is_weighted": true,
-            "qty": "1.00"
-          },
-          {
             "name": "פסטרמה יער שחור",
             "manufacturer": "",
             "item_code": "7290000003024",
@@ -4898,11 +4918,31 @@
             "qty": "1.00"
           },
           {
+            "name": "פסטרמה על האש בואקום",
+            "manufacturer": "",
+            "item_code": "1912",
+            "price": "109.00",
+            "unit_price": "109.0000",
+            "unit": "ק\"ג",
+            "is_weighted": true,
+            "qty": "1.00"
+          },
+          {
             "name": "פסטרמה כף מעושן",
             "manufacturer": "",
             "item_code": "7290000000671",
             "price": "155.00",
             "unit_price": "155.0000",
+            "unit": "ק\"ג",
+            "is_weighted": true,
+            "qty": "1.00"
+          },
+          {
+            "name": "פסטרמה הודו  פרפר בר",
+            "manufacturer": "",
+            "item_code": "1376",
+            "price": "75.00",
+            "unit_price": "75.0000",
             "unit": "ק\"ג",
             "is_weighted": true,
             "qty": "1.00"
@@ -4933,6 +4973,16 @@
             "item_code": "7290000000533",
             "price": "239.00",
             "unit_price": "239.0000",
+            "unit": "ק\"ג",
+            "is_weighted": true,
+            "qty": "1.00"
+          },
+          {
+            "name": "בייקון אנגלי",
+            "manufacturer": "",
+            "item_code": "7290000001564",
+            "price": "149.00",
+            "unit_price": "149.0000",
             "unit": "ק\"ג",
             "is_weighted": true,
             "qty": "1.00"
@@ -4978,121 +5028,11 @@
             "qty": "1.00"
           },
           {
-            "name": "פסטרמה עננים",
+            "name": "קוסטיצה בוואקום",
             "manufacturer": "",
-            "item_code": "7290000003025",
-            "price": "105.00",
-            "unit_price": "105.0000",
-            "unit": "ק\"ג",
-            "is_weighted": true,
-            "qty": "1.00"
-          },
-          {
-            "name": "קוטלט שינקן",
-            "manufacturer": "",
-            "item_code": "7290000000434",
+            "item_code": "7290000101421",
             "price": "169.00",
             "unit_price": "169.0000",
-            "unit": "ק\"ג",
-            "is_weighted": true,
-            "qty": "1.00"
-          },
-          {
-            "name": "פסטרמה רומנית על האש",
-            "manufacturer": "",
-            "item_code": "7290000000546",
-            "price": "139.00",
-            "unit_price": "139.0000",
-            "unit": "ק\"ג",
-            "is_weighted": true,
-            "qty": "1.00"
-          },
-          {
-            "name": "פרס בייקון",
-            "manufacturer": "",
-            "item_code": "7290000000595",
-            "price": "99.00",
-            "unit_price": "99.0000",
-            "unit": "ק\"ג",
-            "is_weighted": true,
-            "qty": "1.00"
-          },
-          {
-            "name": "קוסטיצה חצי וואקום",
-            "manufacturer": "",
-            "item_code": "7290000000692",
-            "price": "189.00",
-            "unit_price": "189.0000",
-            "unit": "ק\"ג",
-            "is_weighted": true,
-            "qty": "1.00"
-          },
-          {
-            "name": "פסטרמה לבן ברבקיו",
-            "manufacturer": "",
-            "item_code": "7290000000413",
-            "price": "149.00",
-            "unit_price": "149.0000",
-            "unit": "ק\"ג",
-            "is_weighted": true,
-            "qty": "1.00"
-          },
-          {
-            "name": "בוזנינה עוף",
-            "manufacturer": "",
-            "item_code": "7290000000499",
-            "price": "75.00",
-            "unit_price": "75.0000",
-            "unit": "ק\"ג",
-            "is_weighted": true,
-            "qty": "1.00"
-          },
-          {
-            "name": "פסטרמה צאך",
-            "manufacturer": "",
-            "item_code": "7290000000647",
-            "price": "155.00",
-            "unit_price": "155.0000",
-            "unit": "ק\"ג",
-            "is_weighted": true,
-            "qty": "1.00"
-          },
-          {
-            "name": "פסטרמה הודו פרס ברבי",
-            "manufacturer": "",
-            "item_code": "7290000000689",
-            "price": "89.00",
-            "unit_price": "89.0000",
-            "unit": "ק\"ג",
-            "is_weighted": true,
-            "qty": "1.00"
-          },
-          {
-            "name": "פסטרמה על האש בואקום",
-            "manufacturer": "",
-            "item_code": "1912",
-            "price": "109.00",
-            "unit_price": "109.0000",
-            "unit": "ק\"ג",
-            "is_weighted": true,
-            "qty": "1.00"
-          },
-          {
-            "name": "פסטרמה הודו  פרפר בר",
-            "manufacturer": "",
-            "item_code": "1376",
-            "price": "75.00",
-            "unit_price": "75.0000",
-            "unit": "ק\"ג",
-            "is_weighted": true,
-            "qty": "1.00"
-          },
-          {
-            "name": "בייקון אנגלי",
-            "manufacturer": "",
-            "item_code": "7290000001564",
-            "price": "149.00",
-            "unit_price": "149.0000",
             "unit": "ק\"ג",
             "is_weighted": true,
             "qty": "1.00"
@@ -5148,6 +5088,66 @@
             "qty": "1.00"
           },
           {
+            "name": "פסטרמה עננים",
+            "manufacturer": "",
+            "item_code": "7290000003025",
+            "price": "105.00",
+            "unit_price": "105.0000",
+            "unit": "ק\"ג",
+            "is_weighted": true,
+            "qty": "1.00"
+          },
+          {
+            "name": "קוטלט שינקן",
+            "manufacturer": "",
+            "item_code": "7290000000434",
+            "price": "169.00",
+            "unit_price": "169.0000",
+            "unit": "ק\"ג",
+            "is_weighted": true,
+            "qty": "1.00"
+          },
+          {
+            "name": "פסטרמה מחולקת",
+            "manufacturer": "",
+            "item_code": "7290000000440",
+            "price": "149.00",
+            "unit_price": "149.0000",
+            "unit": "ק\"ג",
+            "is_weighted": true,
+            "qty": "1.00"
+          },
+          {
+            "name": "פסטרמה רומנית על האש",
+            "manufacturer": "",
+            "item_code": "7290000000546",
+            "price": "139.00",
+            "unit_price": "139.0000",
+            "unit": "ק\"ג",
+            "is_weighted": true,
+            "qty": "1.00"
+          },
+          {
+            "name": "פרס בייקון",
+            "manufacturer": "",
+            "item_code": "7290000000595",
+            "price": "99.00",
+            "unit_price": "99.0000",
+            "unit": "ק\"ג",
+            "is_weighted": true,
+            "qty": "1.00"
+          },
+          {
+            "name": "קוסטיצה חצי וואקום",
+            "manufacturer": "",
+            "item_code": "7290000000692",
+            "price": "189.00",
+            "unit_price": "189.0000",
+            "unit": "ק\"ג",
+            "is_weighted": true,
+            "qty": "1.00"
+          },
+          {
             "name": "שינקה לקס",
             "manufacturer": "",
             "item_code": "1607",
@@ -5163,6 +5163,36 @@
             "item_code": "1394",
             "price": "169.00",
             "unit_price": "169.0000",
+            "unit": "ק\"ג",
+            "is_weighted": true,
+            "qty": "1.00"
+          },
+          {
+            "name": "פסטרמה לבן ברבקיו",
+            "manufacturer": "",
+            "item_code": "7290000000413",
+            "price": "149.00",
+            "unit_price": "149.0000",
+            "unit": "ק\"ג",
+            "is_weighted": true,
+            "qty": "1.00"
+          },
+          {
+            "name": "בוזנינה עוף",
+            "manufacturer": "",
+            "item_code": "7290000000499",
+            "price": "75.00",
+            "unit_price": "75.0000",
+            "unit": "ק\"ג",
+            "is_weighted": true,
+            "qty": "1.00"
+          },
+          {
+            "name": "פסטרמה צאך",
+            "manufacturer": "",
+            "item_code": "7290000000647",
+            "price": "155.00",
+            "unit_price": "155.0000",
             "unit": "ק\"ג",
             "is_weighted": true,
             "qty": "1.00"
@@ -5236,6 +5266,16 @@
             "unit": "ק\"ג",
             "is_weighted": true,
             "qty": "1.00"
+          },
+          {
+            "name": "פסטרמה לבנה מעושנת ב",
+            "manufacturer": "",
+            "item_code": "1913",
+            "price": "109.00",
+            "unit_price": "109.0000",
+            "unit": "ק\"ג",
+            "is_weighted": true,
+            "qty": "1.00"
           }
         ],
         "נקניקיות": [
@@ -5280,6 +5320,16 @@
             "qty": "1.00"
           },
           {
+            "name": "נקניקיות טליאצי",
+            "manufacturer": "",
+            "item_code": "7290000000465",
+            "price": "69.00",
+            "unit_price": "69.0000",
+            "unit": "ק\"ג",
+            "is_weighted": true,
+            "qty": "1.00"
+          },
+          {
             "name": "קבנוס בווארסקיי",
             "manufacturer": "",
             "item_code": "7290000000473",
@@ -5305,6 +5355,16 @@
             "item_code": "7290000000624",
             "price": "49.00",
             "unit_price": "49.0000",
+            "unit": "ק\"ג",
+            "is_weighted": true,
+            "qty": "1.00"
+          },
+          {
+            "name": "נקניקיות שוויצרסקיה",
+            "manufacturer": "",
+            "item_code": "1842",
+            "price": "99.00",
+            "unit_price": "99.0000",
             "unit": "ק\"ג",
             "is_weighted": true,
             "qty": "1.00"
@@ -5360,11 +5420,11 @@
             "qty": "1.00"
           },
           {
-            "name": "נקניקיות וטציניה טבע",
+            "name": "נקניקיות פרנקפורט בק",
             "manufacturer": "",
-            "item_code": "7290000000491",
-            "price": "85.00",
-            "unit_price": "85.0000",
+            "item_code": "7290000001128",
+            "price": "55.00",
+            "unit_price": "55.0000",
             "unit": "ק\"ג",
             "is_weighted": true,
             "qty": "1.00"
@@ -5373,6 +5433,16 @@
             "name": "קבנוס בואקום",
             "manufacturer": "",
             "item_code": "7290000000598",
+            "price": "89.00",
+            "unit_price": "89.0000",
+            "unit": "ק\"ג",
+            "is_weighted": true,
+            "qty": "1.00"
+          },
+          {
+            "name": "קבנוס",
+            "manufacturer": "",
+            "item_code": "7290000001562",
             "price": "89.00",
             "unit_price": "89.0000",
             "unit": "ק\"ג",
@@ -5430,56 +5500,6 @@
             "qty": "1.00"
           },
           {
-            "name": "נקניקיות שמנת אישי ב",
-            "manufacturer": "",
-            "item_code": "1840",
-            "price": "89.00",
-            "unit_price": "89.0000",
-            "unit": "ק\"ג",
-            "is_weighted": true,
-            "qty": "1.00"
-          },
-          {
-            "name": "נקניקיות שוויצרסקיה",
-            "manufacturer": "",
-            "item_code": "1842",
-            "price": "99.00",
-            "unit_price": "99.0000",
-            "unit": "ק\"ג",
-            "is_weighted": true,
-            "qty": "1.00"
-          },
-          {
-            "name": "נקניקיות פרנקפורט בק",
-            "manufacturer": "",
-            "item_code": "7290000001128",
-            "price": "55.00",
-            "unit_price": "55.0000",
-            "unit": "ק\"ג",
-            "is_weighted": true,
-            "qty": "1.00"
-          },
-          {
-            "name": "קבנוס",
-            "manufacturer": "",
-            "item_code": "7290000001562",
-            "price": "89.00",
-            "unit_price": "89.0000",
-            "unit": "ק\"ג",
-            "is_weighted": true,
-            "qty": "1.00"
-          },
-          {
-            "name": "קבנוס כפרי",
-            "manufacturer": "",
-            "item_code": "7290000001649",
-            "price": "89.00",
-            "unit_price": "89.0000",
-            "unit": "ק\"ג",
-            "is_weighted": true,
-            "qty": "1.00"
-          },
-          {
             "name": "נקניקיות בוואריה",
             "manufacturer": "",
             "item_code": "1592",
@@ -5508,6 +5528,16 @@
             "unit": "ק\"ג",
             "is_weighted": true,
             "qty": "1.00"
+          },
+          {
+            "name": "נקניקיות שמנת אישי ב",
+            "manufacturer": "",
+            "item_code": "1840",
+            "price": "89.00",
+            "unit_price": "89.0000",
+            "unit": "ק\"ג",
+            "is_weighted": true,
+            "qty": "1.00"
           }
         ],
         "נקניקים": [
@@ -5517,6 +5547,16 @@
             "item_code": "7290000001032",
             "price": "39.00",
             "unit_price": "39.0000",
+            "unit": "ק\"ג",
+            "is_weighted": true,
+            "qty": "1.00"
+          },
+          {
+            "name": "סלמי פפרוני שלם",
+            "manufacturer": "",
+            "item_code": "1217",
+            "price": "206.00",
+            "unit_price": "206.0000",
             "unit": "ק\"ג",
             "is_weighted": true,
             "qty": "1.00"
@@ -5562,11 +5602,31 @@
             "qty": "1.00"
           },
           {
+            "name": "נקניק פריזר קלאסיק",
+            "manufacturer": "",
+            "item_code": "7290000001526",
+            "price": "59.00",
+            "unit_price": "59.0000",
+            "unit": "ק\"ג",
+            "is_weighted": true,
+            "qty": "1.00"
+          },
+          {
             "name": "סלמי פלס ללא חזיר של",
             "manufacturer": "",
             "item_code": "7290000001698",
             "price": "186.00",
             "unit_price": "186.0000",
+            "unit": "ק\"ג",
+            "is_weighted": true,
+            "qty": "1.00"
+          },
+          {
+            "name": "נקניק חי סלמי סוגוק",
+            "manufacturer": "",
+            "item_code": "1888",
+            "price": "196.00",
+            "unit_price": "196.0000",
             "unit": "ק\"ג",
             "is_weighted": true,
             "qty": "1.00"
@@ -5605,18 +5665,28 @@
             "name": "נקניק פרח פרוס",
             "manufacturer": "",
             "item_code": "7290000000441",
-            "price": "129.00",
-            "unit_price": "129.0000",
+            "price": "139.00",
+            "unit_price": "139.0000",
             "unit": "ק\"ג",
             "is_weighted": true,
             "qty": "1.00"
           },
           {
-            "name": "פריזר עוף ליאונסקיה",
+            "name": "סרוולד לוקסוס",
             "manufacturer": "",
-            "item_code": "7290000000613",
-            "price": "75.00",
-            "unit_price": "75.0000",
+            "item_code": "7290000000461",
+            "price": "189.00",
+            "unit_price": "189.0000",
+            "unit": "ק\"ג",
+            "is_weighted": true,
+            "qty": "1.00"
+          },
+          {
+            "name": "נקניק סלמי בוט",
+            "manufacturer": "",
+            "item_code": "7290000000496",
+            "price": "139.00",
+            "unit_price": "139.0000",
             "unit": "ק\"ג",
             "is_weighted": true,
             "qty": "1.00"
@@ -5762,11 +5832,41 @@
             "qty": "1.00"
           },
           {
+            "name": "נקניק חי סלמי סוגוק",
+            "manufacturer": "",
+            "item_code": "888",
+            "price": "199.00",
+            "unit_price": "199.0000",
+            "unit": "ק\"ג",
+            "is_weighted": true,
+            "qty": "1.00"
+          },
+          {
             "name": "פריזר מיני",
             "manufacturer": "",
             "item_code": "373",
             "price": "55.00",
             "unit_price": "55.0000",
+            "unit": "ק\"ג",
+            "is_weighted": true,
+            "qty": "1.00"
+          },
+          {
+            "name": "נקניק דטסקיה",
+            "manufacturer": "",
+            "item_code": "7290000000432",
+            "price": "89.00",
+            "unit_price": "89.0000",
+            "unit": "ק\"ג",
+            "is_weighted": true,
+            "qty": "1.00"
+          },
+          {
+            "name": "סרוולד לוקסוס",
+            "manufacturer": "",
+            "item_code": "1461",
+            "price": "186.00",
+            "unit_price": "186.0000",
             "unit": "ק\"ג",
             "is_weighted": true,
             "qty": "1.00"
@@ -5812,21 +5912,21 @@
             "qty": "1.00"
           },
           {
-            "name": "סלמי פינסקיה דימוב",
+            "name": "סלמי פפרוני",
             "manufacturer": "",
-            "item_code": "7290000000857",
-            "price": "119.00",
-            "unit_price": "119.0000",
+            "item_code": "7290000000217",
+            "price": "209.00",
+            "unit_price": "209.0000",
             "unit": "ק\"ג",
             "is_weighted": true,
             "qty": "1.00"
           },
           {
-            "name": "סלמי בקר גרנאדה",
+            "name": "סלמי פינסקיה דימוב",
             "manufacturer": "",
-            "item_code": "7290000000247",
-            "price": "109.00",
-            "unit_price": "109.0000",
+            "item_code": "7290000000857",
+            "price": "119.00",
+            "unit_price": "119.0000",
             "unit": "ק\"ג",
             "is_weighted": true,
             "qty": "1.00"
@@ -5907,6 +6007,16 @@
             "item_code": "1559",
             "price": "166.00",
             "unit_price": "166.0000",
+            "unit": "ק\"ג",
+            "is_weighted": true,
+            "qty": "1.00"
+          },
+          {
+            "name": "נקניק קרוביאנקה",
+            "manufacturer": "",
+            "item_code": "7290000000221",
+            "price": "89.00",
+            "unit_price": "89.0000",
             "unit": "ק\"ג",
             "is_weighted": true,
             "qty": "1.00"
@@ -6012,6 +6122,16 @@
             "qty": "1.00"
           },
           {
+            "name": "סלמי פינסקיה דימוב ש",
+            "manufacturer": "",
+            "item_code": "1857",
+            "price": "116.00",
+            "unit_price": "116.0000",
+            "unit": "ק\"ג",
+            "is_weighted": true,
+            "qty": "1.00"
+          },
+          {
             "name": "סלמי טורו",
             "manufacturer": "",
             "item_code": "252",
@@ -6082,6 +6202,56 @@
             "qty": "1.00"
           },
           {
+            "name": "סלמי סינאיה חי מותסס",
+            "manufacturer": "",
+            "item_code": "1672",
+            "price": "186.00",
+            "unit_price": "186.0000",
+            "unit": "ק\"ג",
+            "is_weighted": true,
+            "qty": "1.00"
+          },
+          {
+            "name": "פריזר צהוב קטן",
+            "manufacturer": "",
+            "item_code": "7290000001132",
+            "price": "39.00",
+            "unit_price": "39.0000",
+            "unit": "ק\"ג",
+            "is_weighted": true,
+            "qty": "1.00"
+          },
+          {
+            "name": "פריזר מעושן פרימיום",
+            "manufacturer": "",
+            "item_code": "1372",
+            "price": "59.00",
+            "unit_price": "59.0000",
+            "unit": "ק\"ג",
+            "is_weighted": true,
+            "qty": "1.00"
+          },
+          {
+            "name": "נקניק חי איטלקי דימו",
+            "manufacturer": "",
+            "item_code": "1873",
+            "price": "176.00",
+            "unit_price": "176.0000",
+            "unit": "ק\"ג",
+            "is_weighted": true,
+            "qty": "1.00"
+          },
+          {
+            "name": "נקניק בוקובינסקיה",
+            "manufacturer": "",
+            "item_code": "7290000003036",
+            "price": "89.00",
+            "unit_price": "89.0000",
+            "unit": "ק\"ג",
+            "is_weighted": true,
+            "qty": "1.00"
+          },
+          {
             "name": "נקניק וארשבסקיה דימו",
             "manufacturer": "",
             "item_code": "7290000000853",
@@ -6092,11 +6262,41 @@
             "qty": "1.00"
           },
           {
+            "name": "נקניק פרח שלם",
+            "manufacturer": "",
+            "item_code": "1441",
+            "price": "136.00",
+            "unit_price": "136.0000",
+            "unit": "ק\"ג",
+            "is_weighted": true,
+            "qty": "1.00"
+          },
+          {
             "name": "נקניק ליפצקיה שלם",
             "manufacturer": "",
             "item_code": "1472",
             "price": "116.00",
             "unit_price": "116.0000",
+            "unit": "ק\"ג",
+            "is_weighted": true,
+            "qty": "1.00"
+          },
+          {
+            "name": "פריזר לארוחת בוקר",
+            "manufacturer": "",
+            "item_code": "7290000001455",
+            "price": "99.00",
+            "unit_price": "99.0000",
+            "unit": "ק\"ג",
+            "is_weighted": true,
+            "qty": "1.00"
+          },
+          {
+            "name": "נקניק ליברנייה",
+            "manufacturer": "",
+            "item_code": "7290000001417",
+            "price": "89.00",
+            "unit_price": "89.0000",
             "unit": "ק\"ג",
             "is_weighted": true,
             "qty": "1.00"
@@ -6132,6 +6332,16 @@
             "qty": "1.00"
           },
           {
+            "name": "נקניק ביתי",
+            "manufacturer": "",
+            "item_code": "16044",
+            "price": "135.00",
+            "unit_price": "135.0000",
+            "unit": "ק\"ג",
+            "is_weighted": true,
+            "qty": "1.00"
+          },
+          {
             "name": "סלמי הרץ",
             "manufacturer": "",
             "item_code": "7290000000204",
@@ -6157,6 +6367,16 @@
             "item_code": "7290000000285",
             "price": "229.00",
             "unit_price": "229.0000",
+            "unit": "ק\"ג",
+            "is_weighted": true,
+            "qty": "1.00"
+          },
+          {
+            "name": "בוט מורטדלה מעושן",
+            "manufacturer": "",
+            "item_code": "7290000000453",
+            "price": "109.00",
+            "unit_price": "109.0000",
             "unit": "ק\"ג",
             "is_weighted": true,
             "qty": "1.00"
@@ -6232,6 +6452,26 @@
             "qty": "1.00"
           },
           {
+            "name": "סלמי פיקולו שלם",
+            "manufacturer": "",
+            "item_code": "1951",
+            "price": "196.00",
+            "unit_price": "196.0000",
+            "unit": "ק\"ג",
+            "is_weighted": true,
+            "qty": "1.00"
+          },
+          {
+            "name": "נקניק קיץ שלם",
+            "manufacturer": "",
+            "item_code": "7290000001632",
+            "price": "66.00",
+            "unit_price": "66.0000",
+            "unit": "ק\"ג",
+            "is_weighted": true,
+            "qty": "1.00"
+          },
+          {
             "name": "נקניק סופר דומשניה",
             "manufacturer": "",
             "item_code": "7290000001401",
@@ -6302,11 +6542,21 @@
             "qty": "1.00"
           },
           {
-            "name": "נקניק ראש זלץ",
+            "name": "סלמי סלסיציה",
             "manufacturer": "",
-            "item_code": "7290000000431",
-            "price": "99.00",
-            "unit_price": "99.0000",
+            "item_code": "7290000000452",
+            "price": "189.00",
+            "unit_price": "189.0000",
+            "unit": "ק\"ג",
+            "is_weighted": true,
+            "qty": "1.00"
+          },
+          {
+            "name": "סלמי וינו רוסו",
+            "manufacturer": "",
+            "item_code": "7290000000457",
+            "price": "189.00",
+            "unit_price": "189.0000",
             "unit": "ק\"ג",
             "is_weighted": true,
             "qty": "1.00"
@@ -6322,11 +6572,11 @@
             "qty": "1.00"
           },
           {
-            "name": "נקניק אגוזית",
+            "name": "נקניק לבובסקיה בוואק",
             "manufacturer": "",
-            "item_code": "7290000000799",
-            "price": "109.00",
-            "unit_price": "109.0000",
+            "item_code": "3111",
+            "price": "95.00",
+            "unit_price": "95.0000",
             "unit": "ק\"ג",
             "is_weighted": true,
             "qty": "1.00"
@@ -6337,146 +6587,6 @@
             "item_code": "873",
             "price": "179.00",
             "unit_price": "179.0000",
-            "unit": "ק\"ג",
-            "is_weighted": true,
-            "qty": "1.00"
-          },
-          {
-            "name": "נקניק ליפצקיה",
-            "manufacturer": "",
-            "item_code": "695",
-            "price": "89.00",
-            "unit_price": "89.0000",
-            "unit": "ק\"ג",
-            "is_weighted": true,
-            "qty": "1.00"
-          },
-          {
-            "name": "נקניק אודסקיה אישי ב",
-            "manufacturer": "",
-            "item_code": "1943",
-            "price": "89.00",
-            "unit_price": "89.0000",
-            "unit": "ק\"ג",
-            "is_weighted": true,
-            "qty": "1.00"
-          },
-          {
-            "name": "סלמי בטעם חמוציות חצ",
-            "manufacturer": "",
-            "item_code": "7290000217363",
-            "price": "169.00",
-            "unit_price": "169.0000",
-            "unit": "ק\"ג",
-            "is_weighted": true,
-            "qty": "1.00"
-          },
-          {
-            "name": "נקניק מוסקובסקיה חצי",
-            "manufacturer": "",
-            "item_code": "7290000001602",
-            "price": "106.00",
-            "unit_price": "106.0000",
-            "unit": "ק\"ג",
-            "is_weighted": true,
-            "qty": "1.00"
-          },
-          {
-            "name": "נקניק חי סרוולט בלגי",
-            "manufacturer": "",
-            "item_code": "1868",
-            "price": "186.00",
-            "unit_price": "186.0000",
-            "unit": "ק\"ג",
-            "is_weighted": true,
-            "qty": "1.00"
-          },
-          {
-            "name": "סלמי סינאיה חי מותסס",
-            "manufacturer": "",
-            "item_code": "1672",
-            "price": "186.00",
-            "unit_price": "186.0000",
-            "unit": "ק\"ג",
-            "is_weighted": true,
-            "qty": "1.00"
-          },
-          {
-            "name": "פריזר צהוב קטן",
-            "manufacturer": "",
-            "item_code": "7290000001132",
-            "price": "39.00",
-            "unit_price": "39.0000",
-            "unit": "ק\"ג",
-            "is_weighted": true,
-            "qty": "1.00"
-          },
-          {
-            "name": "פריזר מעושן פרימיום",
-            "manufacturer": "",
-            "item_code": "1372",
-            "price": "59.00",
-            "unit_price": "59.0000",
-            "unit": "ק\"ג",
-            "is_weighted": true,
-            "qty": "1.00"
-          },
-          {
-            "name": "נקניק חי איטלקי דימו",
-            "manufacturer": "",
-            "item_code": "1873",
-            "price": "176.00",
-            "unit_price": "176.0000",
-            "unit": "ק\"ג",
-            "is_weighted": true,
-            "qty": "1.00"
-          },
-          {
-            "name": "נקניק בוקובינסקיה",
-            "manufacturer": "",
-            "item_code": "7290000003036",
-            "price": "89.00",
-            "unit_price": "89.0000",
-            "unit": "ק\"ג",
-            "is_weighted": true,
-            "qty": "1.00"
-          },
-          {
-            "name": "פריזר לארוחת בוקר",
-            "manufacturer": "",
-            "item_code": "7290000001455",
-            "price": "99.00",
-            "unit_price": "99.0000",
-            "unit": "ק\"ג",
-            "is_weighted": true,
-            "qty": "1.00"
-          },
-          {
-            "name": "נקניק ליברנייה",
-            "manufacturer": "",
-            "item_code": "7290000001417",
-            "price": "89.00",
-            "unit_price": "89.0000",
-            "unit": "ק\"ג",
-            "is_weighted": true,
-            "qty": "1.00"
-          },
-          {
-            "name": "נקניק קיץ שלם",
-            "manufacturer": "",
-            "item_code": "7290000001632",
-            "price": "66.00",
-            "unit_price": "66.0000",
-            "unit": "ק\"ג",
-            "is_weighted": true,
-            "qty": "1.00"
-          },
-          {
-            "name": "נקניק לבובסקיה בוואק",
-            "manufacturer": "",
-            "item_code": "3111",
-            "price": "95.00",
-            "unit_price": "95.0000",
             "unit": "ק\"ג",
             "is_weighted": true,
             "qty": "1.00"
@@ -6512,6 +6622,16 @@
             "qty": "1.00"
           },
           {
+            "name": "נקניק צרקסקיה שלם",
+            "manufacturer": "",
+            "item_code": "1392",
+            "price": "149.00",
+            "unit_price": "149.0000",
+            "unit": "ק\"ג",
+            "is_weighted": true,
+            "qty": "1.00"
+          },
+          {
             "name": "נקניק וארשבסקיה של ד",
             "manufacturer": "",
             "item_code": "7290000001853",
@@ -6522,11 +6642,61 @@
             "qty": "1.00"
           },
           {
+            "name": "נקניק דוקטורסקיה דימ",
+            "manufacturer": "",
+            "item_code": "1846",
+            "price": "99.00",
+            "unit_price": "99.0000",
+            "unit": "ק\"ג",
+            "is_weighted": true,
+            "qty": "1.00"
+          },
+          {
+            "name": "נקניק מולוצניה דימוב",
+            "manufacturer": "",
+            "item_code": "1847",
+            "price": "99.00",
+            "unit_price": "99.0000",
+            "unit": "ק\"ג",
+            "is_weighted": true,
+            "qty": "1.00"
+          },
+          {
             "name": "נקניק הרץ בעישון קר",
             "manufacturer": "",
             "item_code": "952",
             "price": "199.00",
             "unit_price": "199.0000",
+            "unit": "ק\"ג",
+            "is_weighted": true,
+            "qty": "1.00"
+          },
+          {
+            "name": "סלמי פיקולו",
+            "manufacturer": "",
+            "item_code": "951",
+            "price": "199.00",
+            "unit_price": "199.0000",
+            "unit": "ק\"ג",
+            "is_weighted": true,
+            "qty": "1.00"
+          },
+          {
+            "name": "פלמידה בעישון קר גדו",
+            "manufacturer": "",
+            "item_code": "7403",
+            "price": "109.00",
+            "unit_price": "109.0000",
+            "unit": "ק\"ג",
+            "is_weighted": true,
+            "qty": "1.00"
+          },
+          {
+            "name": "סלמי צרפתי שלם",
+            "manufacturer": "",
+            "item_code": "1347",
+            "price": "119.00",
+            "unit_price": "119.0000",
             "unit": "ק\"ג",
             "is_weighted": true,
             "qty": "1.00"
@@ -6570,19 +6740,49 @@
             "unit": "ק\"ג",
             "is_weighted": true,
             "qty": "1.00"
-          }
-        ],
-        "בשר לבן": [
+          },
           {
-            "name": "קסלר צוואר",
+            "name": "נקניק ליפצקיה",
             "manufacturer": "",
-            "item_code": "1081",
-            "price": "179.00",
-            "unit_price": "179.0000",
+            "item_code": "695",
+            "price": "89.00",
+            "unit_price": "89.0000",
             "unit": "ק\"ג",
             "is_weighted": true,
             "qty": "1.00"
           },
+          {
+            "name": "נקניק אודסקיה אישי ב",
+            "manufacturer": "",
+            "item_code": "1943",
+            "price": "89.00",
+            "unit_price": "89.0000",
+            "unit": "ק\"ג",
+            "is_weighted": true,
+            "qty": "1.00"
+          },
+          {
+            "name": "פריזר סליבוצניה מיני",
+            "manufacturer": "",
+            "item_code": "7290000001611",
+            "price": "99.00",
+            "unit_price": "99.0000",
+            "unit": "ק\"ג",
+            "is_weighted": true,
+            "qty": "1.00"
+          },
+          {
+            "name": "סלמי בטעם חמוציות חצ",
+            "manufacturer": "",
+            "item_code": "7290000217363",
+            "price": "169.00",
+            "unit_price": "169.0000",
+            "unit": "ק\"ג",
+            "is_weighted": true,
+            "qty": "1.00"
+          }
+        ],
+        "בשר לבן": [
           {
             "name": "פולקה שלם עם עצם",
             "manufacturer": "",
@@ -6604,21 +6804,21 @@
             "qty": "1.00"
           },
           {
-            "name": "קרקובסקיה",
+            "name": "פרושוטו רוסי",
             "manufacturer": "",
-            "item_code": "7290000000654",
-            "price": "99.00",
-            "unit_price": "99.0000",
+            "item_code": "7290000000248",
+            "price": "269.00",
+            "unit_price": "269.0000",
             "unit": "ק\"ג",
             "is_weighted": true,
             "qty": "1.00"
           },
           {
-            "name": "פרושוטו טורינו חדש",
+            "name": "קרקובסקיה",
             "manufacturer": "",
-            "item_code": "7290000000528",
-            "price": "199.00",
-            "unit_price": "199.0000",
+            "item_code": "7290000000654",
+            "price": "99.00",
+            "unit_price": "99.0000",
             "unit": "ק\"ג",
             "is_weighted": true,
             "qty": "1.00"
@@ -6674,21 +6874,11 @@
             "qty": "1.00"
           },
           {
-            "name": "פרושוטו בקר",
+            "name": "פולקה לבן מובחר",
             "manufacturer": "",
-            "item_code": "7290000000508",
-            "price": "159.00",
-            "unit_price": "159.0000",
-            "unit": "ק\"ג",
-            "is_weighted": true,
-            "qty": "1.00"
-          },
-          {
-            "name": "רגליים חזיר",
-            "manufacturer": "",
-            "item_code": "17311",
-            "price": "24.90",
-            "unit_price": "24.9000",
+            "item_code": "17355",
+            "price": "67.90",
+            "unit_price": "67.9000",
             "unit": "ק\"ג",
             "is_weighted": true,
             "qty": "1.00"
@@ -6704,6 +6894,16 @@
             "qty": "1.00"
           },
           {
+            "name": "שוק חזירון",
+            "manufacturer": "",
+            "item_code": "903",
+            "price": "125.00",
+            "unit_price": "125.0000",
+            "unit": "ק\"ג",
+            "is_weighted": true,
+            "qty": "1.00"
+          },
+          {
             "name": "שפק מעושן גוש בואקום",
             "manufacturer": "",
             "item_code": "1961",
@@ -6714,27 +6914,27 @@
             "qty": "1.00"
           },
           {
-            "name": "אסאדו חזיר מעושן",
-            "manufacturer": "",
-            "item_code": "7290000001438",
-            "price": "149.00",
-            "unit_price": "149.0000",
-            "unit": "ק\"ג",
-            "is_weighted": true,
-            "qty": "1.00"
-          },
-          {
             "name": "שוק חזירון",
             "manufacturer": "",
-            "item_code": "903",
-            "price": "125.00",
-            "unit_price": "125.0000",
+            "item_code": "7290000001257",
+            "price": "139.00",
+            "unit_price": "139.0000",
             "unit": "ק\"ג",
             "is_weighted": true,
             "qty": "1.00"
           }
         ],
         "עוף": [
+          {
+            "name": "שניצל עוף",
+            "manufacturer": "",
+            "item_code": "17003",
+            "price": "44.90",
+            "unit_price": "44.9000",
+            "unit": "ק\"ג",
+            "is_weighted": true,
+            "qty": "1.00"
+          },
           {
             "name": "רולדה עוף",
             "manufacturer": "",
@@ -6786,11 +6986,51 @@
             "qty": "1.00"
           },
           {
+            "name": "גב עוף",
+            "manufacturer": "",
+            "item_code": "17006",
+            "price": "7.90",
+            "unit_price": "7.9000",
+            "unit": "ק\"ג",
+            "is_weighted": true,
+            "qty": "1.00"
+          },
+          {
+            "name": "פרגיות עוף עם עור",
+            "manufacturer": "",
+            "item_code": "17020",
+            "price": "49.90",
+            "unit_price": "49.9000",
+            "unit": "ק\"ג",
+            "is_weighted": true,
+            "qty": "1.00"
+          },
+          {
             "name": "ירכיים עוף טרי",
             "manufacturer": "",
             "item_code": "17053",
             "price": "21.90",
             "unit_price": "21.9000",
+            "unit": "ק\"ג",
+            "is_weighted": true,
+            "qty": "1.00"
+          },
+          {
+            "name": "פטה כבד עוף בלוק",
+            "manufacturer": "",
+            "item_code": "7290000001220",
+            "price": "85.00",
+            "unit_price": "85.0000",
+            "unit": "ק\"ג",
+            "is_weighted": true,
+            "qty": "1.00"
+          },
+          {
+            "name": "עוף בגריל",
+            "manufacturer": "",
+            "item_code": "16447",
+            "price": "49.00",
+            "unit_price": "49.0000",
             "unit": "ק\"ג",
             "is_weighted": true,
             "qty": "1.00"
@@ -6826,6 +7066,46 @@
             "qty": "1.00"
           },
           {
+            "name": "כנפיים ברביקיו",
+            "manufacturer": "",
+            "item_code": "16056",
+            "price": "55.00",
+            "unit_price": "55.0000",
+            "unit": "ק\"ג",
+            "is_weighted": true,
+            "qty": "1.00"
+          },
+          {
+            "name": "עוף שלם טרי",
+            "manufacturer": "",
+            "item_code": "17000",
+            "price": "19.90",
+            "unit_price": "19.9000",
+            "unit": "ק\"ג",
+            "is_weighted": true,
+            "qty": "1.00"
+          },
+          {
+            "name": "כבד עוף",
+            "manufacturer": "",
+            "item_code": "7290000017007",
+            "price": "18.90",
+            "unit_price": "18.9000",
+            "unit": "ק\"ג",
+            "is_weighted": true,
+            "qty": "1.00"
+          },
+          {
+            "name": "עוף מפורק",
+            "manufacturer": "",
+            "item_code": "17032",
+            "price": "21.90",
+            "unit_price": "21.9000",
+            "unit": "ק\"ג",
+            "is_weighted": true,
+            "qty": "1.00"
+          },
+          {
             "name": "גרון עוף",
             "manufacturer": "",
             "item_code": "17034",
@@ -6846,11 +7126,31 @@
             "qty": "1.00"
           },
           {
+            "name": "רגל קרושה עוף",
+            "manufacturer": "",
+            "item_code": "16081",
+            "price": "59.00",
+            "unit_price": "59.0000",
+            "unit": "ק\"ג",
+            "is_weighted": true,
+            "qty": "1.00"
+          },
+          {
             "name": "כנפיים עוף",
             "manufacturer": "",
             "item_code": "17005",
             "price": "19.90",
             "unit_price": "19.9000",
+            "unit": "ק\"ג",
+            "is_weighted": true,
+            "qty": "1.00"
+          },
+          {
+            "name": "טחון עוף",
+            "manufacturer": "",
+            "item_code": "17011",
+            "price": "44.90",
+            "unit_price": "44.9000",
             "unit": "ק\"ג",
             "is_weighted": true,
             "qty": "1.00"
@@ -6916,6 +7216,16 @@
             "qty": "1.00"
           },
           {
+            "name": "כנפיים עוף מעושנים",
+            "manufacturer": "",
+            "item_code": "7290000001499",
+            "price": "39.00",
+            "unit_price": "39.0000",
+            "unit": "ק\"ג",
+            "is_weighted": true,
+            "qty": "1.00"
+          },
+          {
             "name": "כרעיים עוף",
             "manufacturer": "",
             "item_code": "17001",
@@ -6936,41 +7246,21 @@
             "qty": "1.00"
           },
           {
+            "name": "פילה עוף מובחר טרי",
+            "manufacturer": "",
+            "item_code": "17013",
+            "price": "44.90",
+            "unit_price": "44.9000",
+            "unit": "ק\"ג",
+            "is_weighted": true,
+            "qty": "1.00"
+          },
+          {
             "name": "פרגיות עוף בלי עור ט",
             "manufacturer": "",
             "item_code": "17030",
             "price": "59.90",
             "unit_price": "59.9000",
-            "unit": "ק\"ג",
-            "is_weighted": true,
-            "qty": "1.00"
-          },
-          {
-            "name": "שיפודי פרגית",
-            "manufacturer": "",
-            "item_code": "7290000776141",
-            "price": "59.90",
-            "unit_price": "59.9000",
-            "unit": "ק\"ג",
-            "is_weighted": true,
-            "qty": "1.00"
-          },
-          {
-            "name": "רגל קרושה עוף",
-            "manufacturer": "",
-            "item_code": "16081",
-            "price": "59.00",
-            "unit_price": "59.0000",
-            "unit": "ק\"ג",
-            "is_weighted": true,
-            "qty": "1.00"
-          },
-          {
-            "name": "כנפיים עוף מעושנים",
-            "manufacturer": "",
-            "item_code": "7290000001499",
-            "price": "39.00",
-            "unit_price": "39.0000",
             "unit": "ק\"ג",
             "is_weighted": true,
             "qty": "1.00"
@@ -6994,15 +7284,75 @@
             "unit": "ק\"ג",
             "is_weighted": true,
             "qty": "1.00"
+          },
+          {
+            "name": "עוף בקארי הודי",
+            "manufacturer": "",
+            "item_code": "15856",
+            "price": "75.00",
+            "unit_price": "75.0000",
+            "unit": "ק\"ג",
+            "is_weighted": true,
+            "qty": "1.00"
+          },
+          {
+            "name": "שיפודי פרגית מעושנים",
+            "manufacturer": "",
+            "item_code": "1463",
+            "price": "85.00",
+            "unit_price": "85.0000",
+            "unit": "ק\"ג",
+            "is_weighted": true,
+            "qty": "1.00"
+          },
+          {
+            "name": "סטייק פרגית",
+            "manufacturer": "",
+            "item_code": "16483",
+            "price": "135.00",
+            "unit_price": "135.0000",
+            "unit": "ק\"ג",
+            "is_weighted": true,
+            "qty": "1.00"
+          },
+          {
+            "name": "שיפודי פרגית",
+            "manufacturer": "",
+            "item_code": "16874",
+            "price": "149.00",
+            "unit_price": "149.0000",
+            "unit": "ק\"ג",
+            "is_weighted": true,
+            "qty": "1.00"
+          },
+          {
+            "name": "שיפודי פרגית",
+            "manufacturer": "",
+            "item_code": "7290000776141",
+            "price": "59.90",
+            "unit_price": "59.9000",
+            "unit": "ק\"ג",
+            "is_weighted": true,
+            "qty": "1.00"
+          },
+          {
+            "name": "ויטצינה עוף",
+            "manufacturer": "",
+            "item_code": "7290000001465",
+            "price": "89.00",
+            "unit_price": "89.0000",
+            "unit": "ק\"ג",
+            "is_weighted": true,
+            "qty": "1.00"
           }
         ],
         "גבינות": [
           {
-            "name": "גבינת כרמן מנצגו כמה",
+            "name": "בלינצס גבינה",
             "manufacturer": "",
-            "item_code": "7290000002003",
-            "price": "229.00",
-            "unit_price": "229.0000",
+            "item_code": "16029",
+            "price": "89.00",
+            "unit_price": "89.0000",
             "unit": "ק\"ג",
             "is_weighted": true,
             "qty": "1.00"
@@ -7108,6 +7458,16 @@
             "qty": "1.00"
           },
           {
+            "name": "גבינה גאודה עגול",
+            "manufacturer": "",
+            "item_code": "7290000002304",
+            "price": "79.00",
+            "unit_price": "79.0000",
+            "unit": "ק\"ג",
+            "is_weighted": true,
+            "qty": "1.00"
+          },
+          {
             "name": "גבינה  סקנדינבית",
             "manufacturer": "",
             "item_code": "2517",
@@ -7178,21 +7538,21 @@
             "qty": "1.00"
           },
           {
-            "name": "גאודה עזים עם צילי",
+            "name": "גבינה צהובה נעם 28%",
             "manufacturer": "",
-            "item_code": "6233",
-            "price": "179.00",
-            "unit_price": "179.0000",
+            "item_code": "7290000002636",
+            "price": "52.85",
+            "unit_price": "52.8500",
             "unit": "ק\"ג",
             "is_weighted": true,
             "qty": "1.00"
           },
           {
-            "name": "בולגרית קוביות קטנות",
+            "name": "גאודה עזים עם צילי",
             "manufacturer": "",
-            "item_code": "7290000006334",
-            "price": "69.00",
-            "unit_price": "69.0000",
+            "item_code": "6233",
+            "price": "179.00",
+            "unit_price": "179.0000",
             "unit": "ק\"ג",
             "is_weighted": true,
             "qty": "1.00"
@@ -7298,6 +7658,16 @@
             "qty": "1.00"
           },
           {
+            "name": "גבינה פושחונסקי",
+            "manufacturer": "",
+            "item_code": "7290000002243",
+            "price": "85.00",
+            "unit_price": "85.0000",
+            "unit": "ק\"ג",
+            "is_weighted": true,
+            "qty": "1.00"
+          },
+          {
             "name": "גבינת וונסלדייל אנגל",
             "manufacturer": "",
             "item_code": "2257",
@@ -7358,6 +7728,16 @@
             "qty": "1.00"
           },
           {
+            "name": "טבורוג קיבוצניק",
+            "manufacturer": "",
+            "item_code": "7290000003403",
+            "price": "35.00",
+            "unit_price": "35.0000",
+            "unit": "ק\"ג",
+            "is_weighted": true,
+            "qty": "1.00"
+          },
+          {
             "name": "גאודה פלפל שחור",
             "manufacturer": "",
             "item_code": "6224",
@@ -7383,6 +7763,26 @@
             "item_code": "7290000411402",
             "price": "79.00",
             "unit_price": "79.0000",
+            "unit": "ק\"ג",
+            "is_weighted": true,
+            "qty": "1.00"
+          },
+          {
+            "name": "גבינת כבשים כמהין",
+            "manufacturer": "",
+            "item_code": "2334",
+            "price": "219.00",
+            "unit_price": "219.0000",
+            "unit": "ק\"ג",
+            "is_weighted": true,
+            "qty": "1.00"
+          },
+          {
+            "name": "גבינה גרוייר מילד מר",
+            "manufacturer": "",
+            "item_code": "2276",
+            "price": "189.00",
+            "unit_price": "189.0000",
             "unit": "ק\"ג",
             "is_weighted": true,
             "qty": "1.00"
@@ -7478,21 +7878,21 @@
             "qty": "1.00"
           },
           {
-            "name": "גאודה גלגל פארמרס הו",
+            "name": "גבינת עיזים גאודה",
             "manufacturer": "",
-            "item_code": "7290000002871",
-            "price": "79.00",
-            "unit_price": "79.0000",
+            "item_code": "7290000002306",
+            "price": "119.00",
+            "unit_price": "119.0000",
             "unit": "ק\"ג",
             "is_weighted": true,
             "qty": "1.00"
           },
           {
-            "name": "גבינה בולגרית קלאסית",
+            "name": "גאודה גלגל פארמרס הו",
             "manufacturer": "",
-            "item_code": "6220",
-            "price": "59.00",
-            "unit_price": "59.0000",
+            "item_code": "7290000002871",
+            "price": "79.00",
+            "unit_price": "79.0000",
             "unit": "ק\"ג",
             "is_weighted": true,
             "qty": "1.00"
@@ -7533,6 +7933,16 @@
             "item_code": "6390",
             "price": "89.00",
             "unit_price": "89.0000",
+            "unit": "ק\"ג",
+            "is_weighted": true,
+            "qty": "1.00"
+          },
+          {
+            "name": "פטינה בסגנון פטה",
+            "manufacturer": "",
+            "item_code": "2052",
+            "price": "45.00",
+            "unit_price": "45.0000",
             "unit": "ק\"ג",
             "is_weighted": true,
             "qty": "1.00"
@@ -7593,446 +8003,6 @@
             "item_code": "7290000002953",
             "price": "209.00",
             "unit_price": "209.0000",
-            "unit": "ק\"ג",
-            "is_weighted": true,
-            "qty": "1.00"
-          },
-          {
-            "name": "קוביות פטה עם פסטו",
-            "manufacturer": "",
-            "item_code": "6230",
-            "price": "89.00",
-            "unit_price": "89.0000",
-            "unit": "ק\"ג",
-            "is_weighted": true,
-            "qty": "1.00"
-          },
-          {
-            "name": "בולגרית מסורתי",
-            "manufacturer": "",
-            "item_code": "7290000006341",
-            "price": "69.00",
-            "unit_price": "69.0000",
-            "unit": "ק\"ג",
-            "is_weighted": true,
-            "qty": "1.00"
-          },
-          {
-            "name": "פיקוליני גבינה",
-            "manufacturer": "",
-            "item_code": "1860",
-            "price": "189.00",
-            "unit_price": "189.0000",
-            "unit": "ק\"ג",
-            "is_weighted": true,
-            "qty": "1.00"
-          },
-          {
-            "name": "גבינת צפתית 9%",
-            "manufacturer": "",
-            "item_code": "7290000002152",
-            "price": "49.00",
-            "unit_price": "49.0000",
-            "unit": "ק\"ג",
-            "is_weighted": true,
-            "qty": "1.00"
-          },
-          {
-            "name": "גאודה מיושן 1000 יום",
-            "manufacturer": "",
-            "item_code": "7290000002201",
-            "price": "149.00",
-            "unit_price": "149.0000",
-            "unit": "ק\"ג",
-            "is_weighted": true,
-            "qty": "1.00"
-          },
-          {
-            "name": "גבינה אדם כדור",
-            "manufacturer": "",
-            "item_code": "7290000002206",
-            "price": "99.00",
-            "unit_price": "99.0000",
-            "unit": "ק\"ג",
-            "is_weighted": true,
-            "qty": "1.00"
-          },
-          {
-            "name": "גבינה גאודה פסטו אדו",
-            "manufacturer": "",
-            "item_code": "7290000002240",
-            "price": "129.00",
-            "unit_price": "129.0000",
-            "unit": "ק\"ג",
-            "is_weighted": true,
-            "qty": "1.00"
-          },
-          {
-            "name": "חטיפי גבינה מעושנת ב",
-            "manufacturer": "",
-            "item_code": "2241",
-            "price": "99.00",
-            "unit_price": "99.0000",
-            "unit": "ק\"ג",
-            "is_weighted": true,
-            "qty": "1.00"
-          },
-          {
-            "name": "גבינה גאודה צילי",
-            "manufacturer": "",
-            "item_code": "2260",
-            "price": "99.00",
-            "unit_price": "99.0000",
-            "unit": "ק\"ג",
-            "is_weighted": true,
-            "qty": "1.00"
-          },
-          {
-            "name": "גבינת שמנת נפוליאון",
-            "manufacturer": "",
-            "item_code": "7290000002502",
-            "price": "55.00",
-            "unit_price": "55.0000",
-            "unit": "ק\"ג",
-            "is_weighted": true,
-            "qty": "1.00"
-          },
-          {
-            "name": "קולאז מוצרלה",
-            "manufacturer": "",
-            "item_code": "2536",
-            "price": "99.00",
-            "unit_price": "99.0000",
-            "unit": "ק\"ג",
-            "is_weighted": true,
-            "qty": "1.00"
-          },
-          {
-            "name": "גבינת ברי פטריות",
-            "manufacturer": "",
-            "item_code": "2894",
-            "price": "199.00",
-            "unit_price": "199.0000",
-            "unit": "ק\"ג",
-            "is_weighted": true,
-            "qty": "1.00"
-          },
-          {
-            "name": "פטה עיזים",
-            "manufacturer": "",
-            "item_code": "7290000002928",
-            "price": "109.00",
-            "unit_price": "109.0000",
-            "unit": "ק\"ג",
-            "is_weighted": true,
-            "qty": "1.00"
-          },
-          {
-            "name": "גבינת קאש",
-            "manufacturer": "",
-            "item_code": "7290000002932",
-            "price": "55.00",
-            "unit_price": "55.0000",
-            "unit": "ק\"ג",
-            "is_weighted": true,
-            "qty": "1.00"
-          },
-          {
-            "name": "גבינה גאודה פסטו הול",
-            "manufacturer": "",
-            "item_code": "7290000002949",
-            "price": "169.00",
-            "unit_price": "169.0000",
-            "unit": "ק\"ג",
-            "is_weighted": true,
-            "qty": "1.00"
-          },
-          {
-            "name": "גבינה בלו סטילטון אנ",
-            "manufacturer": "",
-            "item_code": "7290000002993",
-            "price": "179.00",
-            "unit_price": "179.0000",
-            "unit": "ק\"ג",
-            "is_weighted": true,
-            "qty": "1.00"
-          },
-          {
-            "name": "גבינה קשקבל כבשים גו",
-            "manufacturer": "",
-            "item_code": "6231",
-            "price": "129.00",
-            "unit_price": "129.0000",
-            "unit": "ק\"ג",
-            "is_weighted": true,
-            "qty": "1.00"
-          },
-          {
-            "name": "גבינה גאודה מיושנת ג",
-            "manufacturer": "",
-            "item_code": "2199",
-            "price": "129.00",
-            "unit_price": "129.0000",
-            "unit": "ק\"ג",
-            "is_weighted": true,
-            "qty": "1.00"
-          },
-          {
-            "name": "גבינת קשקבל גלגל",
-            "manufacturer": "",
-            "item_code": "6437",
-            "price": "159.00",
-            "unit_price": "159.0000",
-            "unit": "ק\"ג",
-            "is_weighted": true,
-            "qty": "1.00"
-          },
-          {
-            "name": "גבינה פרומאג דפינואה",
-            "manufacturer": "",
-            "item_code": "2298",
-            "price": "199.00",
-            "unit_price": "199.0000",
-            "unit": "ק\"ג",
-            "is_weighted": true,
-            "qty": "1.00"
-          },
-          {
-            "name": "גבינה אורדה",
-            "manufacturer": "",
-            "item_code": "7290000002161",
-            "price": "46.00",
-            "unit_price": "46.0000",
-            "unit": "ק\"ג",
-            "is_weighted": true,
-            "qty": "1.00"
-          },
-          {
-            "name": "גבינה ברי צרפתי",
-            "manufacturer": "",
-            "item_code": "7290000002222",
-            "price": "119.00",
-            "unit_price": "119.0000",
-            "unit": "ק\"ג",
-            "is_weighted": true,
-            "qty": "1.00"
-          },
-          {
-            "name": "גבינה גאודה עיזים בל",
-            "manufacturer": "",
-            "item_code": "7290000002249",
-            "price": "179.00",
-            "unit_price": "179.0000",
-            "unit": "ק\"ג",
-            "is_weighted": true,
-            "qty": "1.00"
-          },
-          {
-            "name": "חתיכות גבינה",
-            "manufacturer": "",
-            "item_code": "2846",
-            "price": "59.00",
-            "unit_price": "59.0000",
-            "unit": "ק\"ג",
-            "is_weighted": true,
-            "qty": "1.00"
-          },
-          {
-            "name": "גבינה מונטניולו גרמנ",
-            "manufacturer": "",
-            "item_code": "7290000002867",
-            "price": "189.00",
-            "unit_price": "189.0000",
-            "unit": "ק\"ג",
-            "is_weighted": true,
-            "qty": "1.00"
-          },
-          {
-            "name": "גבינה מעושנת טבעי",
-            "manufacturer": "",
-            "item_code": "7290000002895",
-            "price": "109.00",
-            "unit_price": "109.0000",
-            "unit": "ק\"ג",
-            "is_weighted": true,
-            "qty": "1.00"
-          },
-          {
-            "name": "גבינה צדר עם ויסקי",
-            "manufacturer": "",
-            "item_code": "7290000002952",
-            "price": "169.00",
-            "unit_price": "169.0000",
-            "unit": "ק\"ג",
-            "is_weighted": true,
-            "qty": "1.00"
-          },
-          {
-            "name": "גבינה בולגרית 5%",
-            "manufacturer": "",
-            "item_code": "7290000002960",
-            "price": "58.00",
-            "unit_price": "58.0000",
-            "unit": "ק\"ג",
-            "is_weighted": true,
-            "qty": "1.00"
-          },
-          {
-            "name": "פטה עיזים מסורתית",
-            "manufacturer": "",
-            "item_code": "7290000006345",
-            "price": "149.00",
-            "unit_price": "149.0000",
-            "unit": "ק\"ג",
-            "is_weighted": true,
-            "qty": "1.00"
-          },
-          {
-            "name": "גבינת עיזים סרווילטה",
-            "manufacturer": "",
-            "item_code": "7290000002006",
-            "price": "189.00",
-            "unit_price": "189.0000",
-            "unit": "ק\"ג",
-            "is_weighted": true,
-            "qty": "1.00"
-          },
-          {
-            "name": "בסגנון אמנטלר",
-            "manufacturer": "",
-            "item_code": "7290000002008",
-            "price": "89.00",
-            "unit_price": "89.0000",
-            "unit": "ק\"ג",
-            "is_weighted": true,
-            "qty": "1.00"
-          },
-          {
-            "name": "גבינה בולגרית 24%",
-            "manufacturer": "",
-            "item_code": "2520",
-            "price": "69.00",
-            "unit_price": "69.0000",
-            "unit": "ק\"ג",
-            "is_weighted": true,
-            "qty": "1.00"
-          },
-          {
-            "name": "ברינזה צאן",
-            "manufacturer": "",
-            "item_code": "7290000002929",
-            "price": "99.00",
-            "unit_price": "99.0000",
-            "unit": "ק\"ג",
-            "is_weighted": true,
-            "qty": "1.00"
-          },
-          {
-            "name": "גבינה גאודה עשבי תיב",
-            "manufacturer": "",
-            "item_code": "2943",
-            "price": "129.00",
-            "unit_price": "129.0000",
-            "unit": "ק\"ג",
-            "is_weighted": true,
-            "qty": "1.00"
-          },
-          {
-            "name": "נקניקיות גבינה",
-            "manufacturer": "",
-            "item_code": "7290000000679",
-            "price": "59.00",
-            "unit_price": "59.0000",
-            "unit": "ק\"ג",
-            "is_weighted": true,
-            "qty": "1.00"
-          },
-          {
-            "name": "גבינה גאודה כמהין",
-            "manufacturer": "",
-            "item_code": "2280",
-            "price": "179.00",
-            "unit_price": "179.0000",
-            "unit": "ק\"ג",
-            "is_weighted": true,
-            "qty": "1.00"
-          },
-          {
-            "name": "גאודה עזים לנדנה עם",
-            "manufacturer": "",
-            "item_code": "6197",
-            "price": "219.00",
-            "unit_price": "219.0000",
-            "unit": "ק\"ג",
-            "is_weighted": true,
-            "qty": "1.00"
-          },
-          {
-            "name": "רולדה גבינה עזים עם",
-            "manufacturer": "",
-            "item_code": "4152",
-            "price": "159.00",
-            "unit_price": "159.0000",
-            "unit": "ק\"ג",
-            "is_weighted": true,
-            "qty": "1.00"
-          },
-          {
-            "name": "גבינת קממברט בקר ביי",
-            "manufacturer": "",
-            "item_code": "7290000258989",
-            "price": "129.00",
-            "unit_price": "129.0000",
-            "unit": "ק\"ג",
-            "is_weighted": true,
-            "qty": "1.00"
-          },
-          {
-            "name": "בולגרית כבשים",
-            "manufacturer": "",
-            "item_code": "6218",
-            "price": "99.00",
-            "unit_price": "99.0000",
-            "unit": "ק\"ג",
-            "is_weighted": true,
-            "qty": "1.00"
-          },
-          {
-            "name": "פטה עיזים",
-            "manufacturer": "",
-            "item_code": "6219",
-            "price": "99.00",
-            "unit_price": "99.0000",
-            "unit": "ק\"ג",
-            "is_weighted": true,
-            "qty": "1.00"
-          },
-          {
-            "name": "גבינת כבשים כמהין",
-            "manufacturer": "",
-            "item_code": "2334",
-            "price": "219.00",
-            "unit_price": "219.0000",
-            "unit": "ק\"ג",
-            "is_weighted": true,
-            "qty": "1.00"
-          },
-          {
-            "name": "גאודה בימסטר קלאסיק",
-            "manufacturer": "",
-            "item_code": "2344",
-            "price": "139.00",
-            "unit_price": "139.0000",
-            "unit": "ק\"ג",
-            "is_weighted": true,
-            "qty": "1.00"
-          },
-          {
-            "name": "גבינה גרוייר מילד מר",
-            "manufacturer": "",
-            "item_code": "2276",
-            "price": "189.00",
-            "unit_price": "189.0000",
             "unit": "ק\"ג",
             "is_weighted": true,
             "qty": "1.00"
@@ -8158,6 +8128,16 @@
             "qty": "1.00"
           },
           {
+            "name": "קוביות פטה עם פסטו",
+            "manufacturer": "",
+            "item_code": "6230",
+            "price": "89.00",
+            "unit_price": "89.0000",
+            "unit": "ק\"ג",
+            "is_weighted": true,
+            "qty": "1.00"
+          },
+          {
             "name": "גבינה גאודה עיזים כמ",
             "manufacturer": "",
             "item_code": "2281",
@@ -8173,6 +8153,196 @@
             "item_code": "2099",
             "price": "34.00",
             "unit_price": "34.0000",
+            "unit": "ק\"ג",
+            "is_weighted": true,
+            "qty": "1.00"
+          },
+          {
+            "name": "בולגרית מסורתי",
+            "manufacturer": "",
+            "item_code": "7290000006341",
+            "price": "69.00",
+            "unit_price": "69.0000",
+            "unit": "ק\"ג",
+            "is_weighted": true,
+            "qty": "1.00"
+          },
+          {
+            "name": "פיקוליני גבינה",
+            "manufacturer": "",
+            "item_code": "1860",
+            "price": "189.00",
+            "unit_price": "189.0000",
+            "unit": "ק\"ג",
+            "is_weighted": true,
+            "qty": "1.00"
+          },
+          {
+            "name": "גבינת צפתית 9%",
+            "manufacturer": "",
+            "item_code": "7290000002152",
+            "price": "49.00",
+            "unit_price": "49.0000",
+            "unit": "ק\"ג",
+            "is_weighted": true,
+            "qty": "1.00"
+          },
+          {
+            "name": "גאודה מיושן 1000 יום",
+            "manufacturer": "",
+            "item_code": "7290000002201",
+            "price": "149.00",
+            "unit_price": "149.0000",
+            "unit": "ק\"ג",
+            "is_weighted": true,
+            "qty": "1.00"
+          },
+          {
+            "name": "גבינה אדם כדור",
+            "manufacturer": "",
+            "item_code": "7290000002206",
+            "price": "99.00",
+            "unit_price": "99.0000",
+            "unit": "ק\"ג",
+            "is_weighted": true,
+            "qty": "1.00"
+          },
+          {
+            "name": "גבינה גאודה פסטו אדו",
+            "manufacturer": "",
+            "item_code": "7290000002240",
+            "price": "129.00",
+            "unit_price": "129.0000",
+            "unit": "ק\"ג",
+            "is_weighted": true,
+            "qty": "1.00"
+          },
+          {
+            "name": "חטיפי גבינה מעושנת ב",
+            "manufacturer": "",
+            "item_code": "2241",
+            "price": "99.00",
+            "unit_price": "99.0000",
+            "unit": "ק\"ג",
+            "is_weighted": true,
+            "qty": "1.00"
+          },
+          {
+            "name": "גבינה גאודה צילי",
+            "manufacturer": "",
+            "item_code": "2260",
+            "price": "99.00",
+            "unit_price": "99.0000",
+            "unit": "ק\"ג",
+            "is_weighted": true,
+            "qty": "1.00"
+          },
+          {
+            "name": "גבינת שמנת נפוליאון",
+            "manufacturer": "",
+            "item_code": "7290000002502",
+            "price": "55.00",
+            "unit_price": "55.0000",
+            "unit": "ק\"ג",
+            "is_weighted": true,
+            "qty": "1.00"
+          },
+          {
+            "name": "גבינה עמק 28%",
+            "manufacturer": "",
+            "item_code": "2510",
+            "price": "52.85",
+            "unit_price": "52.8500",
+            "unit": "ק\"ג",
+            "is_weighted": true,
+            "qty": "1.00"
+          },
+          {
+            "name": "גבינת גלבוע 22%",
+            "manufacturer": "",
+            "item_code": "7290000002511",
+            "price": "50.24",
+            "unit_price": "50.2400",
+            "unit": "ק\"ג",
+            "is_weighted": true,
+            "qty": "1.00"
+          },
+          {
+            "name": "קולאז מוצרלה",
+            "manufacturer": "",
+            "item_code": "2536",
+            "price": "99.00",
+            "unit_price": "99.0000",
+            "unit": "ק\"ג",
+            "is_weighted": true,
+            "qty": "1.00"
+          },
+          {
+            "name": "גאודה לנדנה בלו קקאו",
+            "manufacturer": "",
+            "item_code": "2811",
+            "price": "179.00",
+            "unit_price": "179.0000",
+            "unit": "ק\"ג",
+            "is_weighted": true,
+            "qty": "1.00"
+          },
+          {
+            "name": "גבינת ברי פטריות",
+            "manufacturer": "",
+            "item_code": "2894",
+            "price": "199.00",
+            "unit_price": "199.0000",
+            "unit": "ק\"ג",
+            "is_weighted": true,
+            "qty": "1.00"
+          },
+          {
+            "name": "פטה עיזים",
+            "manufacturer": "",
+            "item_code": "7290000002928",
+            "price": "109.00",
+            "unit_price": "109.0000",
+            "unit": "ק\"ג",
+            "is_weighted": true,
+            "qty": "1.00"
+          },
+          {
+            "name": "גבינת קאש",
+            "manufacturer": "",
+            "item_code": "7290000002932",
+            "price": "55.00",
+            "unit_price": "55.0000",
+            "unit": "ק\"ג",
+            "is_weighted": true,
+            "qty": "1.00"
+          },
+          {
+            "name": "גבינה גאודה פסטו הול",
+            "manufacturer": "",
+            "item_code": "7290000002949",
+            "price": "169.00",
+            "unit_price": "169.0000",
+            "unit": "ק\"ג",
+            "is_weighted": true,
+            "qty": "1.00"
+          },
+          {
+            "name": "גבינה בלו סטילטון אנ",
+            "manufacturer": "",
+            "item_code": "7290000002993",
+            "price": "179.00",
+            "unit_price": "179.0000",
+            "unit": "ק\"ג",
+            "is_weighted": true,
+            "qty": "1.00"
+          },
+          {
+            "name": "גבינה קשקבל כבשים גו",
+            "manufacturer": "",
+            "item_code": "6231",
+            "price": "129.00",
+            "unit_price": "129.0000",
             "unit": "ק\"ג",
             "is_weighted": true,
             "qty": "1.00"
@@ -8278,6 +8448,16 @@
             "qty": "1.00"
           },
           {
+            "name": "גבינה גאודה מיושנת ג",
+            "manufacturer": "",
+            "item_code": "2199",
+            "price": "129.00",
+            "unit_price": "129.0000",
+            "unit": "ק\"ג",
+            "is_weighted": true,
+            "qty": "1.00"
+          },
+          {
             "name": "גבינה פאווה דיסני",
             "manufacturer": "",
             "item_code": "7290000002851",
@@ -8293,6 +8473,26 @@
             "item_code": "6166",
             "price": "139.00",
             "unit_price": "139.0000",
+            "unit": "ק\"ג",
+            "is_weighted": true,
+            "qty": "1.00"
+          },
+          {
+            "name": "גבינת קשקבל גלגל",
+            "manufacturer": "",
+            "item_code": "6437",
+            "price": "159.00",
+            "unit_price": "159.0000",
+            "unit": "ק\"ג",
+            "is_weighted": true,
+            "qty": "1.00"
+          },
+          {
+            "name": "גבינה פרומאג דפינואה",
+            "manufacturer": "",
+            "item_code": "2298",
+            "price": "199.00",
+            "unit_price": "199.0000",
             "unit": "ק\"ג",
             "is_weighted": true,
             "qty": "1.00"
@@ -8318,21 +8518,21 @@
             "qty": "1.00"
           },
           {
-            "name": "גבינה קשקווליו איטלק",
-            "manufacturer": "",
-            "item_code": "7290000002998",
-            "price": "169.00",
-            "unit_price": "169.0000",
-            "unit": "ק\"ג",
-            "is_weighted": true,
-            "qty": "1.00"
-          },
-          {
             "name": "גבינה גאודה עגבניות",
             "manufacturer": "",
             "item_code": "2178",
             "price": "149.00",
             "unit_price": "149.0000",
+            "unit": "ק\"ג",
+            "is_weighted": true,
+            "qty": "1.00"
+          },
+          {
+            "name": "גבינה מנצגו",
+            "manufacturer": "",
+            "item_code": "7290000006357",
+            "price": "179.00",
+            "unit_price": "179.0000",
             "unit": "ק\"ג",
             "is_weighted": true,
             "qty": "1.00"
@@ -8351,6 +8551,206 @@
             "name": "גבינת שמנת שום שמיר",
             "manufacturer": "",
             "item_code": "7290000006363",
+            "price": "59.00",
+            "unit_price": "59.0000",
+            "unit": "ק\"ג",
+            "is_weighted": true,
+            "qty": "1.00"
+          },
+          {
+            "name": "גבינה גיבנה צאן",
+            "manufacturer": "",
+            "item_code": "7290000002129",
+            "price": "109.00",
+            "unit_price": "109.0000",
+            "unit": "ק\"ג",
+            "is_weighted": true,
+            "qty": "1.00"
+          },
+          {
+            "name": "גבינה אורדה",
+            "manufacturer": "",
+            "item_code": "7290000002161",
+            "price": "46.00",
+            "unit_price": "46.0000",
+            "unit": "ק\"ג",
+            "is_weighted": true,
+            "qty": "1.00"
+          },
+          {
+            "name": "גבינה ברי צרפתי",
+            "manufacturer": "",
+            "item_code": "7290000002222",
+            "price": "119.00",
+            "unit_price": "119.0000",
+            "unit": "ק\"ג",
+            "is_weighted": true,
+            "qty": "1.00"
+          },
+          {
+            "name": "גבינה גאודה עיזים בל",
+            "manufacturer": "",
+            "item_code": "7290000002249",
+            "price": "179.00",
+            "unit_price": "179.0000",
+            "unit": "ק\"ג",
+            "is_weighted": true,
+            "qty": "1.00"
+          },
+          {
+            "name": "גבינת מאסדם אמנטל",
+            "manufacturer": "",
+            "item_code": "7290000002313",
+            "price": "79.00",
+            "unit_price": "79.0000",
+            "unit": "ק\"ג",
+            "is_weighted": true,
+            "qty": "1.00"
+          },
+          {
+            "name": "חתיכות גבינה",
+            "manufacturer": "",
+            "item_code": "2846",
+            "price": "59.00",
+            "unit_price": "59.0000",
+            "unit": "ק\"ג",
+            "is_weighted": true,
+            "qty": "1.00"
+          },
+          {
+            "name": "גבינה מונטניולו גרמנ",
+            "manufacturer": "",
+            "item_code": "7290000002867",
+            "price": "189.00",
+            "unit_price": "189.0000",
+            "unit": "ק\"ג",
+            "is_weighted": true,
+            "qty": "1.00"
+          },
+          {
+            "name": "גבינה מעושנת טבעי",
+            "manufacturer": "",
+            "item_code": "7290000002895",
+            "price": "109.00",
+            "unit_price": "109.0000",
+            "unit": "ק\"ג",
+            "is_weighted": true,
+            "qty": "1.00"
+          },
+          {
+            "name": "גבינה צדר עם ויסקי",
+            "manufacturer": "",
+            "item_code": "7290000002952",
+            "price": "169.00",
+            "unit_price": "169.0000",
+            "unit": "ק\"ג",
+            "is_weighted": true,
+            "qty": "1.00"
+          },
+          {
+            "name": "גבינה בולגרית 5%",
+            "manufacturer": "",
+            "item_code": "7290000002960",
+            "price": "58.00",
+            "unit_price": "58.0000",
+            "unit": "ק\"ג",
+            "is_weighted": true,
+            "qty": "1.00"
+          },
+          {
+            "name": "טבורוג 9% פרמרסקי",
+            "manufacturer": "",
+            "item_code": "6203",
+            "price": "49.00",
+            "unit_price": "49.0000",
+            "unit": "ק\"ג",
+            "is_weighted": true,
+            "qty": "1.00"
+          },
+          {
+            "name": "פטה עיזים מסורתית",
+            "manufacturer": "",
+            "item_code": "7290000006345",
+            "price": "149.00",
+            "unit_price": "149.0000",
+            "unit": "ק\"ג",
+            "is_weighted": true,
+            "qty": "1.00"
+          },
+          {
+            "name": "גבינת עיזים סרווילטה",
+            "manufacturer": "",
+            "item_code": "7290000002006",
+            "price": "189.00",
+            "unit_price": "189.0000",
+            "unit": "ק\"ג",
+            "is_weighted": true,
+            "qty": "1.00"
+          },
+          {
+            "name": "בסגנון אמנטלר",
+            "manufacturer": "",
+            "item_code": "7290000002008",
+            "price": "89.00",
+            "unit_price": "89.0000",
+            "unit": "ק\"ג",
+            "is_weighted": true,
+            "qty": "1.00"
+          },
+          {
+            "name": "גבינה בולגרית 24%",
+            "manufacturer": "",
+            "item_code": "2520",
+            "price": "69.00",
+            "unit_price": "69.0000",
+            "unit": "ק\"ג",
+            "is_weighted": true,
+            "qty": "1.00"
+          },
+          {
+            "name": "גבינה צהובה נעם 22%",
+            "manufacturer": "",
+            "item_code": "7290000002620",
+            "price": "50.24",
+            "unit_price": "50.2400",
+            "unit": "ק\"ג",
+            "is_weighted": true,
+            "qty": "1.00"
+          },
+          {
+            "name": "ברינזה צאן",
+            "manufacturer": "",
+            "item_code": "7290000002929",
+            "price": "99.00",
+            "unit_price": "99.0000",
+            "unit": "ק\"ג",
+            "is_weighted": true,
+            "qty": "1.00"
+          },
+          {
+            "name": "גבינה גאודה עשבי תיב",
+            "manufacturer": "",
+            "item_code": "2943",
+            "price": "129.00",
+            "unit_price": "129.0000",
+            "unit": "ק\"ג",
+            "is_weighted": true,
+            "qty": "1.00"
+          },
+          {
+            "name": "גבינת טבורוג בטעם דו",
+            "manufacturer": "",
+            "item_code": "6221",
+            "price": "55.00",
+            "unit_price": "55.0000",
+            "unit": "ק\"ג",
+            "is_weighted": true,
+            "qty": "1.00"
+          },
+          {
+            "name": "נקניקיות גבינה",
+            "manufacturer": "",
+            "item_code": "7290000000679",
             "price": "59.00",
             "unit_price": "59.0000",
             "unit": "ק\"ג",
@@ -8418,6 +8818,16 @@
             "qty": "1.00"
           },
           {
+            "name": "גבינה גאודה כמהין",
+            "manufacturer": "",
+            "item_code": "2280",
+            "price": "179.00",
+            "unit_price": "179.0000",
+            "unit": "ק\"ג",
+            "is_weighted": true,
+            "qty": "1.00"
+          },
+          {
             "name": "גבינת פקורינו",
             "manufacturer": "",
             "item_code": "2986",
@@ -8428,21 +8838,21 @@
             "qty": "1.00"
           },
           {
-            "name": "גבינה פיקורינו מונטנ",
+            "name": "גאודה עזים לנדנה עם",
             "manufacturer": "",
-            "item_code": "2264",
-            "price": "179.00",
-            "unit_price": "179.0000",
+            "item_code": "6197",
+            "price": "219.00",
+            "unit_price": "219.0000",
             "unit": "ק\"ג",
             "is_weighted": true,
             "qty": "1.00"
           },
           {
-            "name": "גבינה גורגונזולה פיק",
+            "name": "גבינה פיקורינו מונטנ",
             "manufacturer": "",
-            "item_code": "2262",
-            "price": "129.00",
-            "unit_price": "129.0000",
+            "item_code": "2264",
+            "price": "179.00",
+            "unit_price": "179.0000",
             "unit": "ק\"ג",
             "is_weighted": true,
             "qty": "1.00"
@@ -8493,16 +8903,6 @@
             "item_code": "2759",
             "price": "199.00",
             "unit_price": "199.0000",
-            "unit": "ק\"ג",
-            "is_weighted": true,
-            "qty": "1.00"
-          },
-          {
-            "name": "גבינת מלוסין עיזים",
-            "manufacturer": "",
-            "item_code": "2786",
-            "price": "169.00",
-            "unit_price": "169.0000",
             "unit": "ק\"ג",
             "is_weighted": true,
             "qty": "1.00"
@@ -8588,16 +8988,6 @@
             "qty": "1.00"
           },
           {
-            "name": "גבינה אמנטל שוויצרי",
-            "manufacturer": "",
-            "item_code": "2189",
-            "price": "199.00",
-            "unit_price": "199.0000",
-            "unit": "ק\"ג",
-            "is_weighted": true,
-            "qty": "1.00"
-          },
-          {
             "name": "גבינה גאודה עיזים",
             "manufacturer": "",
             "item_code": "2194",
@@ -8633,6 +9023,26 @@
             "item_code": "6397",
             "price": "159.00",
             "unit_price": "159.0000",
+            "unit": "ק\"ג",
+            "is_weighted": true,
+            "qty": "1.00"
+          },
+          {
+            "name": "גבינה דנבלו",
+            "manufacturer": "",
+            "item_code": "6400",
+            "price": "89.00",
+            "unit_price": "89.0000",
+            "unit": "ק\"ג",
+            "is_weighted": true,
+            "qty": "1.00"
+          },
+          {
+            "name": "גבינה פרמזן איטלקי",
+            "manufacturer": "",
+            "item_code": "6402",
+            "price": "139.00",
+            "unit_price": "139.0000",
             "unit": "ק\"ג",
             "is_weighted": true,
             "qty": "1.00"
@@ -8748,11 +9158,31 @@
             "qty": "1.00"
           },
           {
+            "name": "גבינה ברי לה פולה",
+            "manufacturer": "",
+            "item_code": "6431",
+            "price": "125.00",
+            "unit_price": "125.0000",
+            "unit": "ק\"ג",
+            "is_weighted": true,
+            "qty": "1.00"
+          },
+          {
             "name": "גבינה קאש",
             "manufacturer": "",
             "item_code": "6415",
             "price": "62.00",
             "unit_price": "62.0000",
+            "unit": "ק\"ג",
+            "is_weighted": true,
+            "qty": "1.00"
+          },
+          {
+            "name": "טבורוג כפרי",
+            "manufacturer": "",
+            "item_code": "6414",
+            "price": "42.00",
+            "unit_price": "42.0000",
             "unit": "ק\"ג",
             "is_weighted": true,
             "qty": "1.00"
@@ -8808,6 +9238,26 @@
             "qty": "1.00"
           },
           {
+            "name": "גבינת טבורוג עם צימו",
+            "manufacturer": "",
+            "item_code": "6158",
+            "price": "55.00",
+            "unit_price": "55.0000",
+            "unit": "ק\"ג",
+            "is_weighted": true,
+            "qty": "1.00"
+          },
+          {
+            "name": "גבינת טבורוג בטעם חמ",
+            "manufacturer": "",
+            "item_code": "6157",
+            "price": "55.00",
+            "unit_price": "55.0000",
+            "unit": "ק\"ג",
+            "is_weighted": true,
+            "qty": "1.00"
+          },
+          {
             "name": "גבינה טרופדו כמהין",
             "manufacturer": "",
             "item_code": "6159",
@@ -8838,6 +9288,16 @@
             "qty": "1.00"
           },
           {
+            "name": "רולדה גבינה עזים עם",
+            "manufacturer": "",
+            "item_code": "4152",
+            "price": "159.00",
+            "unit_price": "159.0000",
+            "unit": "ק\"ג",
+            "is_weighted": true,
+            "qty": "1.00"
+          },
+          {
             "name": "גבינה וינו עזים ביין",
             "manufacturer": "",
             "item_code": "7290000002273",
@@ -8853,6 +9313,16 @@
             "item_code": "7290000006595",
             "price": "56.00",
             "unit_price": "56.0000",
+            "unit": "ק\"ג",
+            "is_weighted": true,
+            "qty": "1.00"
+          },
+          {
+            "name": "גבינה פלור דה אלפס",
+            "manufacturer": "",
+            "item_code": "3151",
+            "price": "259.00",
+            "unit_price": "259.0000",
             "unit": "ק\"ג",
             "is_weighted": true,
             "qty": "1.00"
@@ -8898,6 +9368,16 @@
             "qty": "1.00"
           },
           {
+            "name": "גבינה אמסטרדם כמהין",
+            "manufacturer": "",
+            "item_code": "7418",
+            "price": "159.00",
+            "unit_price": "159.0000",
+            "unit": "ק\"ג",
+            "is_weighted": true,
+            "qty": "1.00"
+          },
+          {
             "name": "גבינה ברי איל דה פרנ",
             "manufacturer": "",
             "item_code": "3157",
@@ -8928,11 +9408,41 @@
             "qty": "1.00"
           },
           {
+            "name": "גבינת קממברט בקר ביי",
+            "manufacturer": "",
+            "item_code": "7290000258989",
+            "price": "129.00",
+            "unit_price": "129.0000",
+            "unit": "ק\"ג",
+            "is_weighted": true,
+            "qty": "1.00"
+          },
+          {
             "name": "גבינת סנט מור",
             "manufacturer": "",
             "item_code": "7290000258163",
             "price": "199.00",
             "unit_price": "199.0000",
+            "unit": "ק\"ג",
+            "is_weighted": true,
+            "qty": "1.00"
+          },
+          {
+            "name": "בולגרית כבשים",
+            "manufacturer": "",
+            "item_code": "6218",
+            "price": "99.00",
+            "unit_price": "99.0000",
+            "unit": "ק\"ג",
+            "is_weighted": true,
+            "qty": "1.00"
+          },
+          {
+            "name": "פטה עיזים",
+            "manufacturer": "",
+            "item_code": "6219",
+            "price": "99.00",
+            "unit_price": "99.0000",
             "unit": "ק\"ג",
             "is_weighted": true,
             "qty": "1.00"
