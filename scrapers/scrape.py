@@ -146,6 +146,7 @@ def pick(files,chain,store):
 
 def process_chain(key,cfg):
     categorized={c:[] for c in CAT_NAMES}
+    full=[]  # מחירון מלא של הסניף (כל המוצרים)
     store_label=cfg["store"]
     log(f"\n{'='*60}\n{cfg['name']} store={cfg['store']}")
     s=requests.Session(); s.verify=False; s.headers.update({"User-Agent":"Mozilla/5.0"})
@@ -154,7 +155,7 @@ def process_chain(key,cfg):
         files=list_files(s,t)
         tgt=pick(files,cfg["chain_id"],cfg["store"])
         if not tgt:
-            log("  no file"); return categorized,store_label
+            log("  no file"); return categorized,store_label,full
         log(f"  Using: {tgt}")
         raw=s.get(f"{BASE}/file/d/{tgt}",timeout=120).content
         try: content=gzip.decompress(raw)
@@ -175,6 +176,10 @@ def process_chain(key,cfg):
             except: continue
             # רק מוצרים שקילים = מעדנייה/קצבייה (לא ארוז/מקפיא)
             is_weighted = (it.findtext("bIsWeighted") or "0") == "1"
+            # מחירון מלא: ברקוד, שם, יצרן, מחיר, מחיר ליחידת מידה, יחידת מידה, שקיל, כמות
+            full.append([it.findtext("ItemCode") or "",name,(it.findtext("ManufactureName") or "").strip(),price,
+                         it.findtext("UnitOfMeasurePrice") or "",(it.findtext("UnitOfMeasure") or "").strip(),
+                         1 if is_weighted else 0,it.findtext("Quantity") or ""])
             if not is_weighted:
                 continue
             cat=categorize(name)
@@ -190,26 +195,31 @@ def process_chain(key,cfg):
                     "qty":it.findtext("Quantity") or "",
                 })
                 cnt+=1
-        log(f"  Total: {len(items)} | Categorized: {cnt}")
+        log(f"  Total: {len(items)} | Categorized: {cnt} | Full list: {len(full)}")
         for c,lst in categorized.items():
             if lst: log(f"      {c}: {len(lst)}")
     except Exception as e:
         log(f"  ERROR: {e}\n{traceback.format_exc()}")
     finally:
         s.close()
-    return categorized,store_label
+    return categorized,store_label,full
 
 def main():
     os.makedirs("output",exist_ok=True)
     result={"updated":datetime.now().strftime("%d.%m.%Y %H:%M"),"note":"נתונים מסניף כרמיאל",
             "stores":{"tivtaam":"010","keshet":"015"},"chains":{}}
+    full_result={"updated":result["updated"],"note":"מחירון מלא, סניפי כרמיאל",
+                 "fields":["item_code","name","manufacturer","price","unit_price","unit","is_weighted","qty"],"chains":{}}
     try:
         for key,cfg in CHAINS.items():
-            cats,store=process_chain(key,cfg)
+            cats,store,full=process_chain(key,cfg)
             result["chains"][key]={"name":cfg["name"],"store_id":store,"categories":cats}
+            full_result["chains"][key]={"name":cfg["name"],"store_id":store,"items":full}
     finally:
         with open("output/prices.json","w",encoding="utf-8") as f:
             json.dump(result,f,ensure_ascii=False,indent=2)
+        with open("output/full_prices.json","w",encoding="utf-8") as f:
+            json.dump(full_result,f,ensure_ascii=False,separators=(",",":"))
         with open("output/diagnose_output.txt","w",encoding="utf-8") as f:
             f.write("\n".join(LOG))
         print("✅ done")
