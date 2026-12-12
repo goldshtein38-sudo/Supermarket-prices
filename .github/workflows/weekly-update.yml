@@ -2,11 +2,29 @@ name: Weekly Price Update
 
 on:
   schedule:
-    - cron: '0 5 * * 1'
+    # כל שבת ב-18:00 שעון ישראל. GitHub עובד לפי UTC, לכן שתי שעות:
+    # 16:00 UTC בחורף ו-15:00 UTC בקיץ. הבדיקה למטה מריצה רק את זו שיוצאת 18:00 בישראל.
+    - cron: '0 15 * * 6'
+    - cron: '0 16 * * 6'
   workflow_dispatch:
 
 jobs:
+  israel-time:
+    runs-on: ubuntu-latest
+    outputs:
+      run: ${{ steps.check.outputs.run }}
+    steps:
+      - id: check
+        run: |
+          if [ "${{ github.event_name }}" != "schedule" ] || [ "$(TZ=Asia/Jerusalem date +%H)" = "18" ]; then
+            echo "run=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "run=false" >> "$GITHUB_OUTPUT"
+          fi
+
   scrape:
+    needs: israel-time
+    if: needs.israel-time.outputs.run == 'true'
     runs-on: ubuntu-latest
     permissions:
       contents: write
