@@ -8,6 +8,11 @@ on:
     - cron: '0 15 * * 6'
     - cron: '0 16 * * 6'
   workflow_dispatch:
+    inputs:
+      only_mania:
+        description: 'רק הפלייר של מניה (בלי טיב טעם וקשת טעמים)'
+        type: boolean
+        default: false
 
 jobs:
   israel-time:
@@ -37,13 +42,21 @@ jobs:
         with:
           python-version: '3.11'
       - name: Install dependencies
-        run: pip install requests
+        run: |
+          pip install requests
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq poppler-utils tesseract-ocr tesseract-ocr-heb tesseract-ocr-rus
       - name: Run scraper
+        if: ${{ !inputs.only_mania }}
         run: python scrapers/scrape.py
       - name: Price alerts & history (prepare)
+        if: ${{ !inputs.only_mania }}
         run: python scrapers/price_alerts.py
       - name: Build HTML
+        if: ${{ !inputs.only_mania }}
         run: python scrapers/build_html.py
+      - name: Mania flyer (website PDF + OCR)
+        run: python scrapers/mania.py
       - name: Commit and push results
         run: |
           git config user.name "github-actions[bot]"
@@ -53,7 +66,7 @@ jobs:
           git pull --rebase origin main
           git push
       - name: Send price alert (after successful commit)
-        if: success()
+        if: ${{ success() && !inputs.only_mania }}
         env:
           TELEGRAM_TOKEN: ${{ secrets.TELEGRAM_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
