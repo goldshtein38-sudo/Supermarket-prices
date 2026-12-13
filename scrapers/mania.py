@@ -84,9 +84,16 @@ def parse_page(W, pno):
             ru=" ".join(L['t'] for L in sorted(r,key=lambda L:L['y0'])) if r else None
         # multi-buy: "2 יח'" inside the price box above the big digits
         qty=None
-        qn=[w for w in W if isnum(w['t']) and 10<w['h']<25 and 0<b['y0']-w['y0']<30 and b['x0']-15<w['x0']<b['x1']+25]
-        if qn and any("יח" in w['t'] and abs(w['y0']-qn[0]['y0'])<6 for w in W): qty=int(qn[0]['t'])
-        items.append(dict(page=pno,name=nmt,qty=qty,how=how,ru=ru,price=round(price,2),per=per,label=lt,old=old,has_dec=bool(dec),x=round(b['x0']),y=round(b['y0'])))
+        qn=[w for w in W if isnum(w['t']) and len(w['t'])==1 and 14<w['h']<25 and 0<b['y0']-w['y0']<30 and b['x0']-15<w['x0']<b['x1']+25]
+        if qn and any("יח" in w['t'] and abs(w['y0']-qn[0]['y0'])<10 and abs(w['x0']-qn[0]['x0'])<40 for w in W): qty=int(qn[0]['t'])
+        single=None
+        if qty:
+            sn=[w for w in W if isnum(w['t']) and 15<=w['h']<=24 and 20<w['y0']-b['y0']<40 and b['x0']-10<w['x0']<b['x1']+30]
+            if sn:
+                o=sn[0]; od=[w for w in W if 7<=w['h']<=10.5 and isnum(w['t']) and len(w['t'])==2 and o['x1']-3<=w['x0']<=o['x1']+12 and abs(w['y0']-o['y0'])<6]
+                single=float(o['t'])+(float(od[0]['t'])/100 if od else 0)
+                if single<=price/qty: single=None
+        items.append(dict(page=pno,name=nmt,qty=qty,single=single,how=how,ru=ru,price=round(price,2),per=per,label=lt,old=old,has_dec=bool(dec),x=round(b['x0']),y=round(b['y0'])))
     return items
 
 def overlap(a,b):
@@ -108,6 +115,7 @@ def judge(it, W, b):
     why=[]
     if not it['name']: why.append("לא נמצא שם מוצר")
     if it['how']=='overlap': why.append("השם נמצא לפי מיקום משוער")
+    if it['per']=='?' and it['qty']: it['per']='unit'
     if it['per']=='?':
         it['per']='unit' if it['name'] and SIZE.search(it['name']) else '?'
         why.append("לא נמצא סוג המחיר (ליחידה/ל-100 גרם)")
@@ -127,15 +135,18 @@ def judge(it, W, b):
     it['per_kg']=round(it['each']*10,2) if it['per']=='100g' else (it['each'] if it['per']=='kg' else None)
     return it
 
-def ocr_box(png, scale, x0,y0,x1,y1):
+def ocr_box(pdf, pno, x0, y0, x1, y1, dpi=300):
+    """Crop one card from the page with pdftoppm and read it with tesseract (Hebrew). Returns text or None."""
     try:
-        from PIL import Image
-        im=Image.open(png); box=tuple(int(v*scale) for v in (max(0,x0),max(0,y0),x1,y1))
-        p=png+".crop.png"; im.crop(box).save(p)
-        t=subprocess.run(["tesseract",p,"-","-l","heb","--psm","6"],capture_output=True,text=True).stdout
-        os.remove(p); return " ".join(t.split())
-    except Exception as e:
+        k=dpi/72; base=os.path.join(OUT, "crop")
+        subprocess.run(["pdftoppm","-r",str(dpi),"-png","-f",str(pno),"-l",str(pno),"-singlefile",
+                        "-x",str(int(max(0,x0)*k)),"-y",str(int(max(0,y0)*k)),"-W",str(int((x1-x0)*k)),"-H",str(int((y1-y0)*k)),pdf,base],check=True,capture_output=True)
+        t=subprocess.run(["tesseract",base+".png","-","-l","heb+rus","--psm","6"],capture_output=True,text=True).stdout
+        return " ".join(t.split()) or None
+    except Exception:
         return None
+    finally:
+        if os.path.exists(os.path.join(OUT, "crop.png")): os.remove(os.path.join(OUT, "crop.png"))
 
 def find_pdf():
     html = requests.get(PAGE, headers=UA, timeout=60).text
@@ -162,26 +173,19 @@ def main():
     for pno, W in enumerate(P, 1):
         if len(W) < 20:
             continue
-        png = None
         for it in parse_page(W, pno):
             b = next(w for w in W if round(w['x0'])==it['x'] and round(w['y0'])==it['y'] and w['h']>25)
             it = judge(it, W, b)
             if it['conf'] != 'high':
-                if png is None:
-                    base = os.path.join(OUT, f"tmp{pno}")
-                    sh(["pdftoppm", "-r", "300", "-png", "-f", str(pno), "-l", str(pno), "-singlefile", path, base])
-                    png = base + ".png"
-                it['ocr'] = ocr_box(png, 300/72, b['x1']-150, b['y0']-175, b['x1']+32, b['y0']+60)
+                it['ocr'] = ocr_box(path, pno, b['x1']-150, b['y0']-175, b['x1']+32, b['y0']+60)
             items.append(it)
-        if png and os.path.exists(png):
-            os.remove(png)
     alltext = " ".join(w['t'] for W in P for w in W)
     m = (re.search(r'С\s*(\d{1,2}\.\d{1,2}\.\d{2,4})\.?\s*ДО\s*(\d{1,2}\.\d{1,2}\.\d{2,4})', alltext)
          or re.search(r'(\d{1,2}\.\d{1,2}(?:\.\d{2,4})?)\s*(?:-|עד)\s*(\d{1,2}\.\d{1,2}\.\d{2,4})', alltext))
     out = {"updated": datetime.utcnow().strftime("%Y-%m-%d"), "source_page": PAGE, "pdf_url": url,
            "sha256": hashlib.sha256(pdf).hexdigest(), "valid": (m.group(1)+"–"+m.group(2)) if m else None,
            "note": "מחירים מתוך שכבת הטקסט של קובץ הפלייר. conf: high/medium/low; why מסביר מה לבדוק. per_kg ממיר מחיר ל-100 גרם לק\"ג.",
-           "items": [{k: it.get(k) for k in ("page","name","ru","price","per","qty","each","per_kg","old","conf","why","ocr")} for it in items]}
+           "items": [{k: it.get(k) for k in ("page","name","ru","price","per","qty","each","single","per_kg","old","conf","why","ocr")} for it in items]}
     json.dump(out, open("output/mania_flyer.json", "w"), ensure_ascii=False, indent=1)
     n = {c: sum(1 for i in items if i['conf']==c) for c in ("high","medium","low")}
     print(f"Mania flyer: {url} | items {len(items)} | {n}")
