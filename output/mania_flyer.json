@@ -14,6 +14,7 @@
    "per": "100g",
    "qty": null,
    "each": 6.9,
+   "single": null,
    "per_kg": 69.0,
    "old": 7.9,
    "conf": "high",
@@ -28,6 +29,7 @@
    "per": "100g",
    "qty": null,
    "each": 12.9,
+   "single": null,
    "per_kg": 129.0,
    "old": 14.9,
    "conf": "high",
@@ -42,6 +44,7 @@
    "per": "100g",
    "qty": null,
    "each": 14.9,
+   "single": null,
    "per_kg": 149.0,
    "old": 16.9,
    "conf": "high",
@@ -56,6 +59,7 @@
    "per": "100g",
    "qty": null,
    "each": 5.4,
+   "single": null,
    "per_kg": 54.0,
    "old": 5.9,
    "conf": "high",
@@ -70,6 +74,7 @@
    "per": "100g",
    "qty": null,
    "each": 19.9,
+   "single": null,
    "per_kg": 199.0,
    "old": 22.9,
    "conf": "high",
@@ -84,6 +89,7 @@
    "per": "100g",
    "qty": null,
    "each": 15.9,
+   "single": null,
    "per_kg": 159.0,
    "old": 17.9,
    "conf": "high",
@@ -98,6 +104,7 @@
    "per": "100g",
    "qty": null,
    "each": 10.9,
+   "single": null,
    "per_kg": 109.0,
    "old": 12.9,
    "conf": "high",
@@ -112,6 +119,7 @@
    "per": "100g",
    "qty": null,
    "each": 6.9,
+   "single": null,
    "per_kg": 69.0,
    "old": 7.9,
    "conf": "high",
@@ -126,6 +134,7 @@
    "per": "100g",
    "qty": null,
    "each": 6.9,
+   "single": null,
    "per_kg": 69.0,
    "old": 7.9,
    "conf": "high",
@@ -140,6 +149,7 @@
    "per": "unit",
    "qty": null,
    "each": 17.9,
+   "single": null,
    "per_kg": null,
    "old": 20.9,
    "conf": "high",
@@ -154,6 +164,7 @@
    "per": "unit",
    "qty": null,
    "each": 29.9,
+   "single": null,
    "per_kg": null,
    "old": 39.9,
    "conf": "high",
@@ -168,6 +179,7 @@
    "per": "unit",
    "qty": null,
    "each": 49.9,
+   "single": null,
    "per_kg": null,
    "old": 64.9,
    "conf": "high",
@@ -182,13 +194,14 @@
    "per": "100g",
    "qty": null,
    "each": 4.4,
+   "single": null,
    "per_kg": 44.0,
    "old": 4.9,
    "conf": "low",
    "why": [
     "בקובץ יש כמה טקסטים זה על זה באותו מקום"
    ],
-   "ocr": null
+   "ocr": "תהח->סונם ו ועסו ה-יתסו ?שח 2801 |( ‎СВИНАЯ‏ ‎МАМТА‏ ‏- 7 ₪ / מחירל-100 גרם נקניקיותבקר נקניק ‎САРДЕЛЬКИ ГОВЯЖЬИ‏ 5 ‎ТА >: МАМТА‏ ‎маи‏ ב ‎г)‏ 9% ואט | © )| , מחירל-100 גרם 90 ."
   },
   {
    "page": 2,
@@ -198,6 +211,7 @@
    "per": "100g",
    "qty": null,
    "each": 3.4,
+   "single": null,
    "per_kg": 34.0,
    "old": 3.9,
    "conf": "high",
@@ -212,6 +226,7 @@
    "per": "100g",
    "qty": null,
    "each": 6.4,
+   "single": null,
    "per_kg": 64.0,
    "old": 6.9,
    "conf": "high",
@@ -226,6 +241,7 @@
    "per": "100g",
    "qty": null,
    "each": 6.9,
+   "single": null,
    "per_kg": 69.0,
    "old": 7.9,
    "conf": "high",
@@ -240,13 +256,14 @@
    "per": "unit",
    "qty": null,
    "each": 39.9,
+   "single": null,
    "per_kg": null,
    "old": 49.9,
    "conf": "low",
    "why": [
     "בקובץ יש כמה טקסטים זה על זה באותו מקום"
    ],
-   "ocr": null
+   "ocr": "ועסה/תטשש ו ועתטו שר ה-> ‎СКИЕ‏ ‏1110 \"ו הנאתא / ‎МТА‏ ‏₪ ₪ מחיר ל-100 גרם מחיר “4 60 כיסוני בשר בקר דושפרה 850 גר' קרפו ‎ПЕЛЬМЕНИ ДУШПЕРА С ГОВЯДИНОЙ‏ כבש! ‎КРАТ , 850Г‏ .5 זאו ב-| ‎Е 90‏ / 0 מחיר ליחידה \"ויקוט מחי 49° 20656353 2"
   },
   {
    "page": 2,
@@ -256,6 +273,7 @@
    "per": "unit",
    "qty": null,
    "each": 31.9,
+   "single": null,
    "per_kg": null,
    "old": 36.9,
    "conf": "high",
@@ -270,6 +288,7 @@
    "per": "unit",
    "qty": null,
    "each": 37.9,
+   "single": null,
    "per_kg": null,
    "old": 49.9,
    "conf": "high",
@@ -284,6 +303,7 @@
    "per": "unit",
    "qty": null,
    "each": 32.9,
+   "single": null,
    "per_kg": null,
    "old": 39.9,
    "conf": "high",
@@ -298,6 +318,7 @@
    "per": "100g",
    "qty": null,
    "each": 3.4,
+   "single": null,
    "per_kg": 34.0,
    "old": 4.2,
    "conf": "high",
@@ -312,6 +333,7 @@
    "per": "unit",
    "qty": null,
    "each": 39.9,
+   "single": null,
    "per_kg": null,
    "old": 46.9,
    "conf": "high",
@@ -326,6 +348,7 @@
    "per": "unit",
    "qty": null,
    "each": 14.9,
+   "single": null,
    "per_kg": null,
    "old": null,
    "conf": "high",
@@ -340,6 +363,7 @@
    "per": "unit",
    "qty": null,
    "each": 39.9,
+   "single": null,
    "per_kg": null,
    "old": 49.9,
    "conf": "high",
@@ -354,6 +378,7 @@
    "per": "?",
    "qty": null,
    "each": 6.0,
+   "single": null,
    "per_kg": null,
    "old": null,
    "conf": "low",
@@ -363,7 +388,7 @@
     "לא נמצא סוג המחיר (ליחידה/ל-100 גרם)",
     "לא נמצאו האגורות"
    ],
-   "ocr": null
+   "ocr": "& ‏ית חמאה משמנת מפוסטרת‎ ]| ₪011 ‏(צרפת) 200 גר'‎ МАСЛО СЛИВОЧНОЕ ПАСТЕРИЗОВАННОЕ ЕЁЕЕСН 6 (ФРАНЦИЯ) 200 Г"
   },
   {
    "page": 3,
@@ -373,6 +398,7 @@
    "per": "unit",
    "qty": null,
    "each": 27.9,
+   "single": null,
    "per_kg": null,
    "old": null,
    "conf": "high",
@@ -387,6 +413,7 @@
    "per": "unit",
    "qty": null,
    "each": 18.9,
+   "single": null,
    "per_kg": null,
    "old": 23.9,
    "conf": "high",
@@ -401,6 +428,7 @@
    "per": "unit",
    "qty": null,
    "each": 10.9,
+   "single": null,
    "per_kg": null,
    "old": null,
    "conf": "low",
@@ -408,7 +436,7 @@
     "לא נמצא סוג המחיר (ליחידה/ל-100 גרם)",
     "בקובץ יש כמה טקסטים זה על זה באותו מקום"
    ],
-   "ocr": null
+   "ocr": "1 ‏מקלות סורימי/נתחי טורימי מעדן‎ ‏גר'‎ 0 \"КРАБОВЫЕ ПАЛОЧКИ\" ИЗ МЯСА 95 ГР СУРИМИ 200 ГР , \" ‏יל‎ ‎90 ‏ליחידה‎ 4 0-0 680334/5003446"
   },
   {
    "page": 3,
@@ -418,6 +446,7 @@
    "per": "unit",
    "qty": null,
    "each": 9.9,
+   "single": null,
    "per_kg": null,
    "old": null,
    "conf": "low",
@@ -425,7 +454,7 @@
     "לא נמצא סוג המחיר (ליחידה/ל-100 גרם)",
     "בקובץ יש כמה טקסטים זה על זה באותו מקום"
    ],
-   "ocr": null
+   "ocr": "מקלות סורימי/נתחי טורימי מעדן ב 0 גר' ‎\"КРАБОВЫЕ ПАЛОЧКИ\" ИЗ МЯСА‏ ‎ГР СУРИМИ 200 ГР‏ 95 | יל \" . 90 0-0 4 ליחידה 680334/5003146"
   },
   {
    "page": 3,
@@ -435,15 +464,15 @@
    "per": "unit",
    "qty": 3,
    "each": 2.97,
+   "single": null,
    "per_kg": null,
    "old": null,
    "conf": "low",
    "why": [
-    "לא נמצא סוג המחיר (ליחידה/ל-100 גרם)",
     "מבצע כמות: 3 יחידות ב-8.9",
     "בקובץ יש כמה טקסטים זה על זה באותו מקום"
    ],
-   "ocr": null
+   "ocr": "מקלות טורימי/נתחי סורימי מעדן בט 0 גר' ‎\"КРАБОВЫЕ ПАЛОЧКИ\" ИЗ МЯСА‏ , ‎Я 95 ГР СУРИМИ 200 ГР‏ ...>< | 90 0-0 4 ליחידה 680334/5003146 שמן זרעי ענבים כתית מעולה 4 ל' חטיף \\"
   },
   {
    "page": 3,
@@ -453,15 +482,15 @@
    "per": "unit",
    "qty": 3,
    "each": 3.63,
+   "single": null,
    "per_kg": null,
    "old": null,
    "conf": "low",
    "why": [
-    "לא נמצא סוג המחיר (ליחידה/ל-100 גרם)",
     "מבצע כמות: 3 יחידות ב-10.9",
     "בקובץ יש כמה טקסטים זה על זה באותו מקום"
    ],
-   "ocr": null
+   "ocr": "מקלות סורימי/נתחי סורימי מעדן 0 גר' ‎\"КРАБОВЫЕ ПАЛОЧКИ\" ИЗ МЯСА‏ ‎ГР СУРИМИ 200 ГР‏ 5 ₪ - 2-1 ‎ль * 4| =‏ 4 .| 90 0-0 4 ליחידה 680331/5003146 שמן זרעי ענבים כתית מעולה 1 ל' חטי"
   },
   {
    "page": 3,
@@ -471,15 +500,15 @@
    "per": "unit",
    "qty": 3,
    "each": 13.3,
+   "single": null,
    "per_kg": null,
    "old": null,
    "conf": "low",
    "why": [
-    "לא נמצא סוג המחיר (ליחידה/ל-100 גרם)",
     "מבצע כמות: 3 יחידות ב-39.9",
     "בקובץ יש כמה טקסטים זה על זה באותו מקום"
    ],
-   "ocr": null
+   "ocr": "\\בםן ‎„А 093791‏ > ‎а‏ ‏מעדן בטעם דג אלתית דבשתית חמא 5גר' (צו ‎КРАСНАЯ ИКРА,‏ ב[ ‎ЕСН СТРУКТУРИРОВАННАЯ 95 ГР‏ 90 ‎о‏ 9 2 ליחידה 4610138734256 חטיף בוטנים קלויים בציפוי גבינת קמבו"
   },
   {
    "page": 3,
@@ -489,15 +518,15 @@
    "per": "unit",
    "qty": 3,
    "each": 6.63,
+   "single": null,
    "per_kg": null,
    "old": null,
    "conf": "low",
    "why": [
-    "לא נמצא סוג המחיר (ליחידה/ל-100 גרם)",
     "מבצע כמות: 3 יחידות ב-19.9",
     "בקובץ יש כמה טקסטים זה על זה באותו מקום"
    ],
-   "ocr": null
+   "ocr": "о > а ‏שננ‎ ‎а ‏מעדן בטעם דג אלתית דבשתית חמ‎ у) '11 95 Е КРАСНАЯ ИКРА, ЕСН СТРУКТУРИРОВАННАЯ 95 ГР 90 ‏ליחידה‎ 2 9 о 4610138734256 ‏חטיף בוטנים קלויים בציפוי גבינת קמו‎"
   },
   {
    "page": 3,
@@ -507,15 +536,15 @@
    "per": "unit",
    "qty": 2,
    "each": 19.95,
+   "single": null,
    "per_kg": null,
    "old": null,
    "conf": "low",
    "why": [
-    "לא נמצא סוג המחיר (ליחידה/ל-100 גרם)",
     "מבצע כמות: 2 יחידות ב-39.9",
     "בקובץ יש כמה טקסטים זה על זה באותו מקום"
    ],
-   "ocr": null
+   "ocr": "3 = נית חמאה משמנת מפוסטרת (צרפת) 200 גר' ₪011 |] ‎МАСЛО СЛИВОЧНОЕ‏ ‎ПАСТЕРИЗОВАННОЕ ЕЁЕЕСН СТ‏ ‎(ФРАНЦИЯ) 200 Г‏ 7 , \\ 3009 90 ₪ 0- 7 1 ליחידה 4 3256760106125 ו\" גבינת קמבוזולה/ברייט במבחר טעמים"
   },
   {
    "page": 3,
@@ -525,15 +554,15 @@
    "per": "unit",
    "qty": 2,
    "each": 7.95,
+   "single": null,
    "per_kg": null,
    "old": null,
    "conf": "low",
    "why": [
-    "לא נמצא סוג המחיר (ליחידה/ל-100 גרם)",
     "מבצע כמות: 2 יחידות ב-15.9",
     "בקובץ יש כמה טקסטים זה על זה באותו מקום"
    ],
-   "ocr": null
+   "ocr": "3 = נית חמאה משמנת מפוסטרת (צרפת) 200 גר' ₪011 |] ‎МАСЛО СЛИВОЧНОЕ‏ ‎ПАСТЕРИЗОВАННОЕ ЕЁЕЕСН СТ‏ ‎(ФРАНЦИЯ) 200 Г‏ 7 , \\ 3009 90 ₪ 0- 7 1 ליחידה 4 3256760106125 ו\" גבינת קמבוזולה/ברייט במבחר טעמים"
   },
   {
    "page": 3,
@@ -543,15 +572,15 @@
    "per": "unit",
    "qty": 2,
    "each": 4.95,
+   "single": null,
    "per_kg": null,
    "old": null,
    "conf": "low",
    "why": [
-    "לא נמצא סוג המחיר (ליחידה/ל-100 גרם)",
     "מבצע כמות: 2 יחידות ב-9.9",
     "בקובץ יש כמה טקסטים זה על זה באותו מקום"
    ],
-   "ocr": null
+   "ocr": "3 = נית חמאה משמנת מפוסטרת (צרפת) 200 גר' ₪011 |] ‎МАСЛО СЛИВОЧНОЕ‏ ‎ПАСТЕРИЗОВАННОЕ ЕЁЕЕСН СТ‏ ‎(ФРАНЦИЯ) 200 Г‏ 7 , \\ 3009 90 ₪ 0- 7 1 ליחידה 4 3256760106125 ו\" גבינת קמבוזולה/ברייט במבחר טעמים"
   },
   {
    "page": 3,
@@ -561,15 +590,15 @@
    "per": "unit",
    "qty": 2,
    "each": 8.95,
+   "single": null,
    "per_kg": null,
    "old": null,
    "conf": "low",
    "why": [
-    "לא נמצא סוג המחיר (ליחידה/ל-100 גרם)",
     "מבצע כמות: 2 יחידות ב-17.9",
     "בקובץ יש כמה טקסטים זה על זה באותו מקום"
    ],
-   "ocr": null
+   "ocr": "3 = נית חמאה משמנת מפוסטרת (צרפת) 200 גר' ₪011 |] ‎МАСЛО СЛИВОЧНОЕ‏ ‎ПАСТЕРИЗОВАННОЕ ЕЁЕЕСН СТ‏ ‎(ФРАНЦИЯ) 200 Г‏ 7 , \\ 3009 90 ₪ 0- 7 1 ליחידה 4 3256760106125 ו\" גבינת קמבוזולה/ברייט במבחר טעמים"
   },
   {
    "page": 3,
@@ -577,16 +606,17 @@
    "ru": "КРУПА \"НАЦИОНАЛЬ\" В КРЕВЕТКИ АССОРТИМЕНТЕ ТАМПУРА 700-900 300 ГР/ ГР КРАСНАЯ ИКРА, СТРУКТУРИРОВАННАЯ КРЕВЕТКИ С ГОЛОВОЙ, 95 ГР ОТВАРНЫЕ 500 ГР",
    "price": 19.9,
    "per": "unit",
-   "qty": null,
-   "each": 19.9,
+   "qty": 2,
+   "each": 9.95,
+   "single": null,
    "per_kg": null,
    "old": null,
    "conf": "low",
    "why": [
-    "לא נמצא סוג המחיר (ליחידה/ל-100 גרם)",
+    "מבצע כמות: 2 יחידות ב-19.9",
     "בקובץ יש כמה טקסטים זה על זה באותו מקום"
    ],
-   "ocr": null
+   "ocr": "| שננם 3 ל מעדן בטעם דג אלתית דבשתית חמ! ‎У) '11 95‏ ‎Е КРАСНАЯ ИКРА,‏ ‎ЕСН СТРУКТУРИРОВАННАЯ 95 ГР‏ 90 ‎о‏ 9 2 ליחידה 4610138734256"
   },
   {
    "page": 3,
@@ -596,6 +626,7 @@
    "per": "unit",
    "qty": null,
    "each": 19.9,
+   "single": null,
    "per_kg": null,
    "old": 25.9,
    "conf": "high",
@@ -608,16 +639,17 @@
    "ru": "ПЕЛЬМЕНИ СЫР КАМБОЦОЛА/BRIETTE \"МАЛЮТКА\"/ГУРМЕ В АССОРТИМЕНТЕ 700 ГР (ГУРМАН) (ГЕРМАНИЯ)",
    "price": 24.9,
    "per": "unit",
-   "qty": null,
-   "each": 24.9,
+   "qty": 2,
+   "each": 12.45,
+   "single": null,
    "per_kg": null,
    "old": null,
    "conf": "low",
    "why": [
-    "לא נמצא סוג המחיר (ליחידה/ל-100 גרם)",
+    "מבצע כמות: 2 יחידות ב-24.9",
     "בקובץ יש כמה טקסטים זה על זה באותו מקום"
    ],
-   "ocr": null
+   "ocr": "90 ה - 7 1 ליחידה 4 3256760106125 ו\" גבינת קמבוזולה/ברייט במבחר טעמים (גרמניה) 125 גר' ‎СЫР КАМБОЦОЛА/ВЕИЕТТЕ ЖА‏ ‎В АССОРТИМЕНТЕ (ГЕРМАНИЯ)‏ ‎125Г‏ ‎Ав ) |‏ | 90 - 1 2 ליחידה /49423/49720/49829 49126/49928/51723/51822 עד 3 יח'/מימושים בקנייה ‎ЛПМ‏"
   },
   {
    "page": 3,
@@ -625,16 +657,17 @@
    "ru": "ПЕЛЬМЕНИ СЫР КАМБОЦОЛА/BRIETTE \"МАЛЮТКА\"/ГУРМЕ В АССОРТИМЕНТЕ 700 ГР (ГУРМАН) (ГЕРМАНИЯ)",
    "price": 19.9,
    "per": "unit",
-   "qty": null,
-   "each": 19.9,
+   "qty": 2,
+   "each": 9.95,
+   "single": null,
    "per_kg": null,
    "old": null,
    "conf": "low",
    "why": [
-    "לא נמצא סוג המחיר (ליחידה/ל-100 גרם)",
+    "מבצע כמות: 2 יחידות ב-19.9",
     "בקובץ יש כמה טקסטים זה על זה באותו מקום"
    ],
-   "ocr": null
+   "ocr": "90 ה - 7 1 ליחידה 4 3256760106125 ו\" גבינת קמבוזולה/ברייט במבחר טעמים (גרמניה) 125 גר' ‎СЫР КАМБОЦОЛА/ВЕИЕТТЕ ЖА‏ ‎В АССОРТИМЕНТЕ (ГЕРМАНИЯ)‏ ‎125Г‏ ‏שי ‎ЕЕ” |‏ 90 - 1 2 ליחידה /49423/49720/49829 49126/49928/51723/51822 -₪ 1 ר/ ר/ = רו ר\"ו"
   },
   {
    "page": 3,
@@ -644,15 +677,15 @@
    "per": "unit",
    "qty": 2,
    "each": 7.45,
+   "single": null,
    "per_kg": null,
    "old": null,
    "conf": "low",
    "why": [
-    "לא נמצא סוג המחיר (ליחידה/ל-100 גרם)",
     "מבצע כמות: 2 יחידות ב-14.9",
     "בקובץ יש כמה טקסטים זה על זה באותו מקום"
    ],
-   "ocr": null
+   "ocr": "90 ‎о‏ 9 2 ליחידה ‏4610138734256 ‏חטיף בוטנים קלויים בציפוי גבינת קמר במבחר טעמים 150 גר' | ‎ЖАРЕНЫЙ АРАХИС В ГЛАЗУРИ,‏ שדדםו ‎МАНИЯ) В АССОРТИМЕНТЕ 150 Г‏ ‏יור ‏ל"
   },
   {
    "page": 3,
@@ -662,15 +695,15 @@
    "per": "unit",
    "qty": 2,
    "each": 4.95,
+   "single": null,
    "per_kg": null,
    "old": null,
    "conf": "low",
    "why": [
-    "לא נמצא סוג המחיר (ליחידה/ל-100 גרם)",
     "מבצע כמות: 2 יחידות ב-9.9",
     "בקובץ יש כמה טקסטים זה על זה באותו מקום"
    ],
-   "ocr": null
+   "ocr": "90 ‎о‏ 9 2 ליחידה 4610138734256 חטיף בוטנים קלויים בציפוי גבינת קמבוז במבחר טעמים 150 גר' ‎л)‏ ‎ЖАРЕНЫЙ АРАХИС В ГЛАЗУРИ,‏ דד ‎РМАНИЯ) В АССОРТИМЕНТЕ 150 Г‏ ‎г - = -‏ יור “=„ 1 )7№ כולל המוצרים) ומוגבל עד 3 יח\"/מימו | כו ר/ ‎ла Л‏ רו רו . ‎г‏ .| כ)"
   },
   {
    "page": 3,
@@ -680,15 +713,15 @@
    "per": "unit",
    "qty": 2,
    "each": 4.95,
+   "single": null,
    "per_kg": null,
    "old": null,
    "conf": "low",
    "why": [
-    "לא נמצא סוג המחיר (ליחידה/ל-100 גרם)",
     "מבצע כמות: 2 יחידות ב-9.9",
     "בקובץ יש כמה טקסטים זה על זה באותו מקום"
    ],
-   "ocr": null
+   "ocr": "0 - 9 2 ליחידה 4610138734256 חטיף בוטנים קלויים בציפוי גבינת קמב במבחר טעמים 150 גר' | ‎ЖАРЕНЫЙ АРАХИС В ГЛАЗУРИ,‏ ש=דדם!ו ‎МАНИЯ) В АССОРТИМЕНТЕ 150 Г‏ יור .“>„ ] - — - רז / רשו רי"
   },
   {
    "page": 3,
@@ -698,6 +731,7 @@
    "per": "unit",
    "qty": null,
    "each": 11.9,
+   "single": null,
    "per_kg": null,
    "old": null,
    "conf": "low",
@@ -705,7 +739,7 @@
     "לא נמצא סוג המחיר (ליחידה/ל-100 גרם)",
     "בקובץ יש כמה טקסטים זה על זה באותו מקום"
    ],
-   "ocr": null
+   "ocr": "0 ‏ליחידה‎ 4 0-0 680334/5003146 оп ‏שמן זרעי ענבים כתית מעולה 4 ל'‎ ‏בג‎ РЕТКО ‏ו‎ ‎7 МАСЛО ВИНОГРАДНОЙ ог КОСТОЧКИ, РАФИНИРОВАННОЕ РИЕТВО СОНСЕЕЦ 1 Л Е > ₪ ‏יי‎ ‎8004275054418"
   },
   {
    "page": 3,
@@ -715,6 +749,7 @@
    "per": "unit",
    "qty": null,
    "each": 29.9,
+   "single": null,
    "per_kg": null,
    "old": null,
    "conf": "low",
@@ -722,7 +757,7 @@
     "לא נמצא סוג המחיר (ליחידה/ל-100 גרם)",
     "בקובץ יש כמה טקסטים זה על זה באותו מקום"
    ],
-   "ocr": null
+   "ocr": "0 ‏ליחידה‎ 4 0-0 680334/5003146 ‏שמן זרעי ענבים כתית מעולה 4 ל' חטי‎ ‏ב‎ РЕТКО ‏ו‎ ‎ЗУРИ, МАСЛО ВИНОГРАДНОЙ ‏זו‎ КОСТОЧКИ, РАФИНИРОВАННОЕ РИЕТВО СОНСЕЕЦ 1 Л Е 4 я ао 8004275054418"
   },
   {
    "page": 3,
@@ -732,6 +767,7 @@
    "per": "unit",
    "qty": null,
    "each": 29.9,
+   "single": null,
    "per_kg": null,
    "old": 36.9,
    "conf": "high",
@@ -746,13 +782,14 @@
    "per": "unit",
    "qty": null,
    "each": 29.9,
+   "single": null,
    "per_kg": null,
    "old": 39.9,
    "conf": "low",
    "why": [
     "בקובץ יש כמה טקסטים זה על זה באותו מקום"
    ],
-   "ocr": null
+   "ocr": "к 90 ‏ליחידה‎ 2 1 77 49423/49720/49829/ 49126/49928/51723/51822 ‏עד 3 יח'/מימושים בקנייה אחת‎ ПРИ ПОКУПКЕ СВЫШЕ 50 ШЕК ‏מאפהפירוז'קי עם מילוי בשר עגל 600 גר'‎ 6 ПИРОЖКИ С НАЧИНКОЙ ИЗ ТЕЛЯТИНЫ 600 Г 8"
   },
   {
    "page": 3,
@@ -762,13 +799,14 @@
    "per": "unit",
    "qty": null,
    "each": 14.9,
+   "single": null,
    "per_kg": null,
    "old": null,
    "conf": "low",
    "why": [
     "בקובץ יש כמה טקסטים זה על זה באותו מקום"
    ],
-   "ocr": null
+   "ocr": "{ ‏(לא כולל המוצרים) ומוגבל עד 3 יח'/!‎ 0 ШЕ 50 ШЕК (НЕ ВКЛЮЧАЯ ЭТИ ТОВАРЫ) ‏בלינצ'סים במילוי גבינה/פירות יער 300 גר' | מאו‎ НЫ РВЕМЩМ | 00Г БЛИНЧИКИ С ТВОРОГОМ/ С ЛЕСНОЙ ЯГОДОЙ 300 ГР | : ₪"
   },
   {
    "page": 3,
@@ -778,13 +816,14 @@
    "per": "unit",
    "qty": null,
    "each": 12.9,
+   "single": null,
    "per_kg": null,
    "old": null,
    "conf": "low",
    "why": [
     "בקובץ יש כמה טקסטים זה על זה באותו מקום"
    ],
-   "ocr": null
+   "ocr": "8004275054418 №7) ₪50 ‏מותנה בקנייה מעל‎ ОВАРЫ) И ДО 3 ШТ/АКЦИЙ 8 ‏טבעפרוסט קפוא במבחר סוגים 800 גר' בליני‎ ЛОМ СВЕЖЕМОРОЖЕНЫЕ ОВОЩИ ТЕМАЕВО$Т ‏סז‎ В АССОРТИМЕНТЕ 800 ГР 00 ГР = ( 0 ₪ = ‏ב‎ 9 за . ЧЕ:"
   },
   {
    "page": 3,
@@ -794,6 +833,7 @@
    "per": "unit",
    "qty": null,
    "each": 14.9,
+   "single": null,
    "per_kg": null,
    "old": null,
    "conf": "high",
@@ -806,13 +846,14 @@
    "ru": "МАНГО/БАНАН/АНАНАС В ШОКОЛАДНОЙ ГЛАЗУРИ ЗАМОРОЖЕННЫЕ, 80-90 Г",
    "price": 16.9,
    "per": "unit",
-   "qty": null,
-   "each": 16.9,
+   "qty": 2,
+   "each": 8.45,
+   "single": 9.9,
    "per_kg": null,
    "old": null,
-   "conf": "medium",
+   "conf": "high",
    "why": [
-    "לא נמצא סוג המחיר (ליחידה/ל-100 גרם)"
+    "מבצע כמות: 2 יחידות ב-16.9"
    ],
    "ocr": null
   },
@@ -824,6 +865,7 @@
    "per": "unit",
    "qty": null,
    "each": 19.9,
+   "single": null,
    "per_kg": null,
    "old": 25.9,
    "conf": "high",
@@ -838,6 +880,7 @@
    "per": "unit",
    "qty": null,
    "each": 64.9,
+   "single": null,
    "per_kg": null,
    "old": null,
    "conf": "high",
@@ -852,6 +895,7 @@
    "per": "unit",
    "qty": null,
    "each": 59.9,
+   "single": null,
    "per_kg": null,
    "old": null,
    "conf": "high",
@@ -866,6 +910,7 @@
    "per": "unit",
    "qty": null,
    "each": 54.9,
+   "single": null,
    "per_kg": null,
    "old": null,
    "conf": "high",
@@ -880,6 +925,7 @@
    "per": "unit",
    "qty": null,
    "each": 24.9,
+   "single": null,
    "per_kg": null,
    "old": 34.9,
    "conf": "high",
@@ -892,13 +938,14 @@
    "ru": "\"КРАБОВЫЕ ПАЛОЧКИ\" ИЗ МЯСА СУРИМИ 200 ГР",
    "price": 12.9,
    "per": "unit",
-   "qty": null,
-   "each": 12.9,
+   "qty": 3,
+   "each": 4.3,
+   "single": 5.9,
    "per_kg": null,
    "old": null,
-   "conf": "medium",
+   "conf": "high",
    "why": [
-    "לא נמצא סוג המחיר (ליחידה/ל-100 גרם)"
+    "מבצע כמות: 3 יחידות ב-12.9"
    ],
    "ocr": null
   },
@@ -910,6 +957,7 @@
    "per": "kg",
    "qty": null,
    "each": 16.9,
+   "single": null,
    "per_kg": 16.9,
    "old": 26.9,
    "conf": "high",
@@ -924,6 +972,7 @@
    "per": "unit",
    "qty": null,
    "each": 24.9,
+   "single": null,
    "per_kg": null,
    "old": null,
    "conf": "high",
@@ -938,6 +987,7 @@
    "per": "100g",
    "qty": null,
    "each": 8.9,
+   "single": null,
    "per_kg": 89.0,
    "old": null,
    "conf": "high",
@@ -952,6 +1002,7 @@
    "per": "100g",
    "qty": null,
    "each": 14.9,
+   "single": null,
    "per_kg": 149.0,
    "old": null,
    "conf": "high",
@@ -966,6 +1017,7 @@
    "per": "100g",
    "qty": null,
    "each": 6.9,
+   "single": null,
    "per_kg": 69.0,
    "old": null,
    "conf": "high",
@@ -980,6 +1032,7 @@
    "per": "100g",
    "qty": null,
    "each": 3.4,
+   "single": null,
    "per_kg": 34.0,
    "old": null,
    "conf": "high",
@@ -994,6 +1047,7 @@
    "per": "100g",
    "qty": null,
    "each": 8.9,
+   "single": null,
    "per_kg": 89.0,
    "old": null,
    "conf": "high",
@@ -1008,6 +1062,7 @@
    "per": "100g",
    "qty": null,
    "each": 4.5,
+   "single": null,
    "per_kg": 45.0,
    "old": null,
    "conf": "high",
@@ -1022,6 +1077,7 @@
    "per": "100g",
    "qty": null,
    "each": 4.4,
+   "single": null,
    "per_kg": 44.0,
    "old": null,
    "conf": "high",
@@ -1034,13 +1090,14 @@
    "ru": "ЛОСОСЬ ГОРЯЧЕГО КОПЧЕНИЯ НАТУРАЛЬНЫЙ/С ЧЕРНЫМ ПЕРЦЕМ, ЗАМОРОЖЕННЫЙ, 125 Г (ГЕРМАНИЯ)",
    "price": 44.9,
    "per": "unit",
-   "qty": null,
-   "each": 44.9,
+   "qty": 2,
+   "each": 22.45,
+   "single": 24.9,
    "per_kg": null,
    "old": null,
-   "conf": "medium",
+   "conf": "high",
    "why": [
-    "לא נמצא סוג המחיר (ליחידה/ל-100 גרם)"
+    "מבצע כמות: 2 יחידות ב-44.9"
    ],
    "ocr": null
   },
@@ -1052,6 +1109,7 @@
    "per": "?",
    "qty": null,
    "each": 14.9,
+   "single": null,
    "per_kg": null,
    "old": null,
    "conf": "low",
@@ -1059,7 +1117,7 @@
     "השם נמצא לפי מיקום משוער",
     "לא נמצא סוג המחיר (ליחידה/ל-100 גרם)"
    ],
-   "ocr": null
+   "ocr": "=> 2% ‏איה‎ >< ь* / Е . - - | 733670/733748 7 2 2 ) 0119 < 4 6 0 | \\ННОЕ . = ‏אא \\ / ו‎ %< \\ | м \\ | ао ‏החשמה‎ спишь ‏המאה‎"
   },
   {
    "page": 4,
@@ -1069,6 +1127,7 @@
    "per": "unit",
    "qty": null,
    "each": 59.9,
+   "single": null,
    "per_kg": null,
    "old": 74.9,
    "conf": "high",
@@ -1083,6 +1142,7 @@
    "per": "100g",
    "qty": null,
    "each": 8.9,
+   "single": null,
    "per_kg": 89.0,
    "old": null,
    "conf": "high",
@@ -1097,6 +1157,7 @@
    "per": "100g",
    "qty": null,
    "each": 4.9,
+   "single": null,
    "per_kg": 49.0,
    "old": null,
    "conf": "high",
@@ -1111,6 +1172,7 @@
    "per": "100g",
    "qty": null,
    "each": 14.9,
+   "single": null,
    "per_kg": 149.0,
    "old": null,
    "conf": "high",
@@ -1125,6 +1187,7 @@
    "per": "unit",
    "qty": null,
    "each": 12.9,
+   "single": null,
    "per_kg": null,
    "old": null,
    "conf": "high",
@@ -1139,6 +1202,7 @@
    "per": "unit",
    "qty": null,
    "each": 27.9,
+   "single": null,
    "per_kg": null,
    "old": null,
    "conf": "high",
@@ -1153,6 +1217,7 @@
    "per": "unit",
    "qty": null,
    "each": 29.9,
+   "single": null,
    "per_kg": null,
    "old": null,
    "conf": "high",
@@ -1167,6 +1232,7 @@
    "per": "unit",
    "qty": null,
    "each": 14.9,
+   "single": null,
    "per_kg": null,
    "old": 18.9,
    "conf": "high",
@@ -1181,6 +1247,7 @@
    "per": "unit",
    "qty": null,
    "each": 29.9,
+   "single": null,
    "per_kg": null,
    "old": null,
    "conf": "high",
@@ -1195,6 +1262,7 @@
    "per": "unit",
    "qty": null,
    "each": 39.9,
+   "single": null,
    "per_kg": null,
    "old": 51.9,
    "conf": "high",
@@ -1209,6 +1277,7 @@
    "per": "100g",
    "qty": null,
    "each": 8.9,
+   "single": null,
    "per_kg": 89.0,
    "old": 10.9,
    "conf": "high",
@@ -1223,6 +1292,7 @@
    "per": "100g",
    "qty": null,
    "each": 9.9,
+   "single": null,
    "per_kg": 99.0,
    "old": 12.9,
    "conf": "high",
@@ -1237,6 +1307,7 @@
    "per": "100g",
    "qty": null,
    "each": 4.9,
+   "single": null,
    "per_kg": 49.0,
    "old": 5.9,
    "conf": "high",
@@ -1251,6 +1322,7 @@
    "per": "unit",
    "qty": null,
    "each": 49.9,
+   "single": null,
    "per_kg": null,
    "old": null,
    "conf": "high",
@@ -1265,6 +1337,7 @@
    "per": "100g",
    "qty": null,
    "each": 8.9,
+   "single": null,
    "per_kg": 89.0,
    "old": 9.9,
    "conf": "high",
@@ -1279,6 +1352,7 @@
    "per": "100g",
    "qty": null,
    "each": 5.9,
+   "single": null,
    "per_kg": 59.0,
    "old": 7.9,
    "conf": "high",
@@ -1293,6 +1367,7 @@
    "per": "100g",
    "qty": null,
    "each": 8.5,
+   "single": null,
    "per_kg": 85.0,
    "old": 10.9,
    "conf": "high",
@@ -1307,6 +1382,7 @@
    "per": "100g",
    "qty": null,
    "each": 8.9,
+   "single": null,
    "per_kg": 89.0,
    "old": null,
    "conf": "high",
@@ -1321,6 +1397,7 @@
    "per": "100g",
    "qty": null,
    "each": 5.4,
+   "single": null,
    "per_kg": 54.0,
    "old": 6.9,
    "conf": "high",
@@ -1335,6 +1412,7 @@
    "per": "100g",
    "qty": null,
    "each": 9.9,
+   "single": null,
    "per_kg": 99.0,
    "old": null,
    "conf": "high",
@@ -1349,6 +1427,7 @@
    "per": "100g",
    "qty": null,
    "each": 8.5,
+   "single": null,
    "per_kg": 85.0,
    "old": 10.9,
    "conf": "high",
@@ -1363,6 +1442,7 @@
    "per": "unit",
    "qty": null,
    "each": 23.9,
+   "single": null,
    "per_kg": null,
    "old": 30.9,
    "conf": "high",
@@ -1377,6 +1457,7 @@
    "per": "100g",
    "qty": null,
    "each": 2.4,
+   "single": null,
    "per_kg": 24.0,
    "old": 3.5,
    "conf": "high",
@@ -1389,13 +1470,14 @@
    "ru": "МАСЛО ДНЕПРОВСКОЕ XБKK (БЕЗ СОЛИ) 180 ГР",
    "price": 14.9,
    "per": "unit",
-   "qty": null,
-   "each": 14.9,
+   "qty": 2,
+   "each": 7.45,
+   "single": 7.9,
    "per_kg": null,
    "old": null,
-   "conf": "medium",
+   "conf": "high",
    "why": [
-    "לא נמצא סוג המחיר (ליחידה/ל-100 גרם)"
+    "מבצע כמות: 2 יחידות ב-14.9"
    ],
    "ocr": null
   },
@@ -1407,6 +1489,7 @@
    "per": "unit",
    "qty": null,
    "each": 10.9,
+   "single": null,
    "per_kg": null,
    "old": 13.9,
    "conf": "high",
@@ -1421,6 +1504,7 @@
    "per": "unit",
    "qty": null,
    "each": 13.9,
+   "single": null,
    "per_kg": null,
    "old": 16.9,
    "conf": "high",
@@ -1435,6 +1519,7 @@
    "per": "unit",
    "qty": null,
    "each": 16.9,
+   "single": null,
    "per_kg": null,
    "old": 19.9,
    "conf": "high",
@@ -1449,6 +1534,7 @@
    "per": "unit",
    "qty": null,
    "each": 18.9,
+   "single": null,
    "per_kg": null,
    "old": 24.9,
    "conf": "high",
@@ -1463,6 +1549,7 @@
    "per": "unit",
    "qty": null,
    "each": 11.9,
+   "single": null,
    "per_kg": null,
    "old": null,
    "conf": "high",
@@ -1477,6 +1564,7 @@
    "per": "100g",
    "qty": null,
    "each": 3.9,
+   "single": null,
    "per_kg": 39.0,
    "old": 4.9,
    "conf": "high",
@@ -1491,6 +1579,7 @@
    "per": "unit",
    "qty": null,
    "each": 18.9,
+   "single": null,
    "per_kg": null,
    "old": null,
    "conf": "high",
@@ -1503,13 +1592,14 @@
    "ru": "СЫРНЫЙ ПРОДУКТ: СВАЛЯ/ РОССИЙСКИЙ/ДВАРО/ГУРМАН 150 ГР (ЛИТВА)",
    "price": 24.9,
    "per": "unit",
-   "qty": null,
-   "each": 24.9,
+   "qty": 2,
+   "each": 12.45,
+   "single": 14.9,
    "per_kg": null,
    "old": null,
-   "conf": "medium",
+   "conf": "high",
    "why": [
-    "לא נמצא סוג המחיר (ליחידה/ל-100 גרם)"
+    "מבצע כמות: 2 יחידות ב-24.9"
    ],
    "ocr": null
   },
@@ -1521,6 +1611,7 @@
    "per": "100g",
    "qty": null,
    "each": 7.9,
+   "single": null,
    "per_kg": 79.0,
    "old": 8.9,
    "conf": "high",
@@ -1535,6 +1626,7 @@
    "per": "unit",
    "qty": null,
    "each": 9.9,
+   "single": null,
    "per_kg": null,
    "old": null,
    "conf": "high",
@@ -1547,13 +1639,14 @@
    "ru": "ПОМИДОРЫ DAVIA В СОБСТВЕННОМ СОКУ В АССОРТИМЕНТЕ 400 Г",
    "price": 14.9,
    "per": "unit",
-   "qty": null,
-   "each": 14.9,
+   "qty": 3,
+   "each": 4.97,
+   "single": 5.9,
    "per_kg": null,
    "old": null,
-   "conf": "medium",
+   "conf": "high",
    "why": [
-    "לא נמצא סוג המחיר (ליחידה/ל-100 גרם)"
+    "מבצע כמות: 3 יחידות ב-14.9"
    ],
    "ocr": null
   },
@@ -1565,6 +1658,7 @@
    "per": "unit",
    "qty": null,
    "each": 34.9,
+   "single": null,
    "per_kg": null,
    "old": null,
    "conf": "high",
@@ -1577,13 +1671,14 @@
    "ru": "КОМПОТ ИЗ СЛИВЫ/ЧЕРНОСЛИВА 700 Г/ПЕРСИКА 720 Г",
    "price": 24.9,
    "per": "unit",
-   "qty": null,
-   "each": 24.9,
+   "qty": 2,
+   "each": 12.45,
+   "single": 15.9,
    "per_kg": null,
    "old": null,
-   "conf": "medium",
+   "conf": "high",
    "why": [
-    "לא נמצא סוג המחיר (ליחידה/ל-100 גרם)"
+    "מבצע כמות: 2 יחידות ב-24.9"
    ],
    "ocr": null
   },
@@ -1595,6 +1690,7 @@
    "per": "unit",
    "qty": null,
    "each": 11.9,
+   "single": null,
    "per_kg": null,
    "old": 15.9,
    "conf": "high",
@@ -1609,6 +1705,7 @@
    "per": "unit",
    "qty": null,
    "each": 109.9,
+   "single": null,
    "per_kg": null,
    "old": null,
    "conf": "high",
@@ -1623,6 +1720,7 @@
    "per": "unit",
    "qty": null,
    "each": 94.9,
+   "single": null,
    "per_kg": null,
    "old": 109.9,
    "conf": "high",
@@ -1637,6 +1735,7 @@
    "per": "unit",
    "qty": null,
    "each": 94.9,
+   "single": null,
    "per_kg": null,
    "old": null,
    "conf": "high",
@@ -1651,6 +1750,7 @@
    "per": "unit",
    "qty": null,
    "each": 69.9,
+   "single": null,
    "per_kg": null,
    "old": null,
    "conf": "high",
@@ -1665,6 +1765,7 @@
    "per": "unit",
    "qty": null,
    "each": 34.9,
+   "single": null,
    "per_kg": null,
    "old": 39.9,
    "conf": "high",
@@ -1679,6 +1780,7 @@
    "per": "unit",
    "qty": null,
    "each": 84.9,
+   "single": null,
    "per_kg": null,
    "old": null,
    "conf": "high",
@@ -1693,6 +1795,7 @@
    "per": "?",
    "qty": null,
    "each": 17.9,
+   "single": null,
    "per_kg": null,
    "old": null,
    "conf": "low",
@@ -1701,7 +1804,7 @@
     "השם נמצא לפי מיקום משוער",
     "לא נמצא סוג המחיר (ליחידה/ל-100 גרם)"
    ],
-   "ocr": null
+   "ocr": "‎ГРАФАСОЛЬ ПЕЧЕНАЯ /-‏ ה ‎В АССОРТИМЕНТЕ 480 ГР |‏ ‎Е р‏ | ‎я‏ -- -- ‎оч‏ = ו 1\" | .ל \\ 147% ן ‎о‏ | | \\ \\\\\\, 60 % ` | 9 = 4 דכווםוזוורב ועו ראורת זוווווח"
   },
   {
    "page": 6,
@@ -1711,6 +1814,7 @@
    "per": "unit",
    "qty": null,
    "each": 16.9,
+   "single": null,
    "per_kg": null,
    "old": 19.9,
    "conf": "high",
@@ -1723,13 +1827,14 @@
    "ru": "МАКАРОННЫЕ ИЗДЕЛИЯ REGGIA В АССОРТИМЕНТЕ (ИТАЛИЯ) 500 ГР",
    "price": 12.9,
    "per": "unit",
-   "qty": null,
-   "each": 12.9,
+   "qty": 3,
+   "each": 4.3,
+   "single": 5.9,
    "per_kg": null,
    "old": null,
-   "conf": "medium",
+   "conf": "high",
    "why": [
-    "לא נמצא סוג המחיר (ליחידה/ל-100 גרם)"
+    "מבצע כמות: 3 יחידות ב-12.9"
    ],
    "ocr": null
   },
@@ -1741,6 +1846,7 @@
    "per": "unit",
    "qty": null,
    "each": 13.9,
+   "single": null,
    "per_kg": null,
    "old": 18.9,
    "conf": "high",
@@ -1755,6 +1861,7 @@
    "per": "unit",
    "qty": null,
    "each": 10.9,
+   "single": null,
    "per_kg": null,
    "old": 14.9,
    "conf": "high",
@@ -1769,13 +1876,14 @@
    "per": "unit",
    "qty": null,
    "each": 29.9,
+   "single": null,
    "per_kg": null,
    "old": null,
    "conf": "medium",
    "why": [
     "המחיר הקודם (15.9) לא גבוה ממחיר המבצע"
    ],
-   "ocr": null
+   "ocr": "И ‏רוו דרוש‎ 540 ГР ПОМИДОРЫ БВА\\ЛА В СОБСТВЕННОМ СОКУ В АССОРТИМЕНТЕ 400 Г 0 мА) бАй | ‚ А / ₪ ‏ג ’ -י שבי‎ [Г ‏שו הקורי‎ ^ “ав Пелем 4 —— 59 ‏ליחידה‎ ‏ריבת ויטה חבושים/תותים/שזיפים ריבת‎ 680 Г ‏גר'‎ 0 ВАРЕНЬЕ ‏הדוע‎ АЙВА/КЛУБНИКА/ СЛИВА 680-690 Г 6/7 ЗА ‏היער‎"
   },
   {
    "page": 6,
@@ -1783,13 +1891,14 @@
    "ru": "КОНСЕРВИРОВАННЫЙ ПЕРЕЦ В АССОРТИМЕНТЕ 295-540 ГР",
    "price": 19.9,
    "per": "unit",
-   "qty": null,
-   "each": 19.9,
+   "qty": 2,
+   "each": 9.95,
+   "single": 14.9,
    "per_kg": null,
    "old": null,
-   "conf": "medium",
+   "conf": "high",
    "why": [
-    "לא נמצא סוג המחיר (ליחידה/ל-100 גרם)"
+    "מבצע כמות: 2 יחידות ב-19.9"
    ],
    "ocr": null
   },
@@ -1801,6 +1910,7 @@
    "per": "unit",
    "qty": null,
    "each": 99.9,
+   "single": null,
    "per_kg": null,
    "old": 114.9,
    "conf": "low",
@@ -1808,7 +1918,7 @@
     "כתוב ל-100 גרם אבל זה משקה בבקבוק, נלקח כמחיר ליחידה",
     "בקובץ יש כמה טקסטים זה על זה באותו מקום"
    ],
-   "ocr": null
+   "ocr": "“ 0 ‏ונונאו הועו?ך/כוץ =וטרורוע\\ זר/ו רצו‎ ЕНТЕ В АССОРТИМЕНТЕ (ИТАЛИЯ) БУЛ 50ГР 500 ГР ‏ח‎ > | У ее, ‏יז'‎ 3 90 ро ‏ל‎ 90 ₪ а << : ₪ 5 ‏ליחידה‎ 550 ‏ויסקי סקוטי שיבס ריגל 42 שנה 700 מ\"ל | ויסק‎ ДИЯ) ВИСКИ ШОТЛАНДСКИЙ СНМА$ ВЕСАЕ о мл 12 ЛЕТ 700 МЛ и = ‏כ.‎ + | Е + ₪"
   },
   {
    "page": 6,
@@ -1818,13 +1928,14 @@
    "per": "unit",
    "qty": null,
    "each": 89.9,
+   "single": null,
    "per_kg": null,
    "old": 109.9,
    "conf": "low",
    "why": [
     "בקובץ יש כמה טקסטים זה על זה באותו מקום"
    ],
-   "ocr": null
+   "ocr": "РА БИК КИГЫ КУ ТАНИ КИИГСГНУА ВЕЗАС омл 12 ЛЕТ 700 МЛ т | 2 20 5 ‏מחיר ליחידה‎ пон ‏ויסקי אירי ג'יימסון 700 מ\"ל‎ 700 ВИСКИ )АМЕЗОМ ‏הפוח!‎ М/Н!$КЕУ М!5Т 700 МЛ 0 МЛ $ 90 ) \\ : 7 ‏מחיר ליחידה מח‎"
   },
   {
    "page": 6,
@@ -1834,6 +1945,7 @@
    "per": "unit",
    "qty": null,
    "each": 19.9,
+   "single": null,
    "per_kg": null,
    "old": 24.9,
    "conf": "high",
@@ -1846,13 +1958,14 @@
    "ru": "ЧАЙ GREENFIELD В АССОРТИМЕНТЕ 25 ПАКЕТОВ, 37.5 - 50 ГР",
    "price": 17.9,
    "per": "unit",
-   "qty": null,
-   "each": 17.9,
+   "qty": 2,
+   "each": 8.95,
+   "single": 11.9,
    "per_kg": null,
    "old": null,
-   "conf": "medium",
+   "conf": "high",
    "why": [
-    "לא נמצא סוג המחיר (ליחידה/ל-100 גרם)"
+    "מבצע כמות: 2 יחידות ב-17.9"
    ],
    "ocr": null
   },
@@ -1864,6 +1977,7 @@
    "per": "unit",
    "qty": null,
    "each": 129.0,
+   "single": null,
    "per_kg": null,
    "old": 149.0,
    "conf": "high",
@@ -1878,6 +1992,7 @@
    "per": "unit",
    "qty": null,
    "each": 89.9,
+   "single": null,
    "per_kg": null,
    "old": 99.9,
    "conf": "high",
@@ -1892,6 +2007,7 @@
    "per": "unit",
    "qty": null,
    "each": 39.9,
+   "single": null,
    "per_kg": null,
    "old": 44.9,
    "conf": "high",
@@ -1906,6 +2022,7 @@
    "per": "unit",
    "qty": null,
    "each": 24.9,
+   "single": null,
    "per_kg": null,
    "old": null,
    "conf": "high",
@@ -1920,6 +2037,7 @@
    "per": "unit",
    "qty": null,
    "each": 29.9,
+   "single": null,
    "per_kg": null,
    "old": 39.9,
    "conf": "high",
@@ -1934,6 +2052,7 @@
    "per": "unit",
    "qty": null,
    "each": 59.9,
+   "single": null,
    "per_kg": null,
    "old": 69.9,
    "conf": "high",
@@ -1948,6 +2067,7 @@
    "per": "unit",
    "qty": null,
    "each": 11.9,
+   "single": null,
    "per_kg": null,
    "old": 14.9,
    "conf": "high",
@@ -1960,13 +2080,14 @@
    "ru": "ПЕЧЕНЬЕ «ЛУЖОК» В АССОРТИМЕНТЕ 180 ГР",
    "price": 9.9,
    "per": "unit",
-   "qty": null,
-   "each": 9.9,
+   "qty": 3,
+   "each": 3.3,
+   "single": 5.9,
    "per_kg": null,
    "old": null,
-   "conf": "medium",
+   "conf": "high",
    "why": [
-    "לא נמצא סוג המחיר (ליחידה/ל-100 גרם)"
+    "מבצע כמות: 3 יחידות ב-9.9"
    ],
    "ocr": null
   },
@@ -1978,6 +2099,7 @@
    "per": "unit",
    "qty": null,
    "each": 16.9,
+   "single": null,
    "per_kg": null,
    "old": 19.9,
    "conf": "high",
@@ -1992,6 +2114,7 @@
    "per": "unit",
    "qty": null,
    "each": 16.9,
+   "single": null,
    "per_kg": null,
    "old": 20.9,
    "conf": "high",
@@ -2004,13 +2127,14 @@
    "ru": "ХРУСТЯЩЕЕ ПЕЧЕНЬЕ/ШОКО-ЧИПС/ СО ВКУСОМ СЛИВОЧНОГО МАСЛА, 100 ГР",
    "price": 12.9,
    "per": "unit",
-   "qty": null,
-   "each": 12.9,
+   "qty": 3,
+   "each": 4.3,
+   "single": 6.9,
    "per_kg": null,
    "old": null,
-   "conf": "medium",
+   "conf": "high",
    "why": [
-    "לא נמצא סוג המחיר (ליחידה/ל-100 גרם)"
+    "מבצע כמות: 3 יחידות ב-12.9"
    ],
    "ocr": null
   },
@@ -2022,6 +2146,7 @@
    "per": "unit",
    "qty": null,
    "each": 59.9,
+   "single": null,
    "per_kg": null,
    "old": null,
    "conf": "high",
@@ -2036,6 +2161,7 @@
    "per": "unit",
    "qty": null,
    "each": 24.9,
+   "single": null,
    "per_kg": null,
    "old": null,
    "conf": "high",
@@ -2048,13 +2174,14 @@
    "ru": "БЕЛЬГИЙСКИЕ ВАФЛИ/ГОЛЛАНДСКИЕ ВАФЛИ С КАРАМЕЛЬЮ/СЛОЕНОЕ ПЕЧЕНЬЕ 250 ГР",
    "price": 21.9,
    "per": "unit",
-   "qty": null,
-   "each": 21.9,
+   "qty": 2,
+   "each": 10.95,
+   "single": 13.9,
    "per_kg": null,
    "old": null,
-   "conf": "medium",
+   "conf": "high",
    "why": [
-    "לא נמצא סוג המחיר (ליחידה/ל-100 גרם)"
+    "מבצע כמות: 2 יחידות ב-21.9"
    ],
    "ocr": null
   },
@@ -2066,6 +2193,7 @@
    "per": "unit",
    "qty": null,
    "each": 44.9,
+   "single": null,
    "per_kg": null,
    "old": null,
    "conf": "high",
@@ -2080,6 +2208,7 @@
    "per": "unit",
    "qty": null,
    "each": 109.9,
+   "single": null,
    "per_kg": null,
    "old": 119.9,
    "conf": "high",
@@ -2094,6 +2223,7 @@
    "per": "unit",
    "qty": null,
    "each": 89.9,
+   "single": null,
    "per_kg": null,
    "old": null,
    "conf": "high",
@@ -2108,6 +2238,7 @@
    "per": "unit",
    "qty": null,
    "each": 79.9,
+   "single": null,
    "per_kg": null,
    "old": 89.9,
    "conf": "high",
@@ -2122,6 +2253,7 @@
    "per": "unit",
    "qty": null,
    "each": 59.9,
+   "single": null,
    "per_kg": null,
    "old": null,
    "conf": "high",
@@ -2136,6 +2268,7 @@
    "per": "unit",
    "qty": null,
    "each": 64.9,
+   "single": null,
    "per_kg": null,
    "old": null,
    "conf": "high",
@@ -2148,13 +2281,14 @@
    "ru": "ВИНО LETTO/BON VOYAGE/GREEN LEE В АССОРТИМЕНТЕ (МОЛДОВА) 1 Л",
    "price": 64.9,
    "per": "unit",
-   "qty": null,
-   "each": 64.9,
+   "qty": 2,
+   "each": 32.45,
+   "single": 34.9,
    "per_kg": null,
    "old": null,
-   "conf": "medium",
+   "conf": "high",
    "why": [
-    "לא נמצא סוג המחיר (ליחידה/ל-100 גרם)"
+    "מבצע כמות: 2 יחידות ב-64.9"
    ],
    "ocr": null
   },
@@ -2164,13 +2298,14 @@
    "ru": "ВИНО ANDES В АССОРТИМЕНТЕ (ЧИЛИ) 750 МЛ",
    "price": 49.9,
    "per": "unit",
-   "qty": null,
-   "each": 49.9,
+   "qty": 2,
+   "each": 24.95,
+   "single": 34.9,
    "per_kg": null,
    "old": null,
-   "conf": "medium",
+   "conf": "high",
    "why": [
-    "לא נמצא סוג המחיר (ליחידה/ל-100 גרם)"
+    "מבצע כמות: 2 יחידות ב-49.9"
    ],
    "ocr": null
   },
@@ -2182,6 +2317,7 @@
    "per": "unit",
    "qty": null,
    "each": 54.9,
+   "single": null,
    "per_kg": null,
    "old": 69.9,
    "conf": "high",
@@ -2194,13 +2330,14 @@
    "ru": "ОВСЯНОЕ ПЕЧЕНЬЕ КЛАССИЧЕСКОЕ \"ХВАТАЙ-КА\" 400 Г",
    "price": 15.9,
    "per": "unit",
-   "qty": null,
-   "each": 15.9,
+   "qty": 2,
+   "each": 7.95,
+   "single": 9.9,
    "per_kg": null,
    "old": null,
-   "conf": "medium",
+   "conf": "high",
    "why": [
-    "לא נמצא סוג המחיר (ליחידה/ל-100 גרם)"
+    "מבצע כמות: 2 יחידות ב-15.9"
    ],
    "ocr": null
   },
@@ -2210,13 +2347,14 @@
    "ru": "БИСКВИТНОЕ ПИРОЖНОЕ С СУФЛЕЙНО-КРЕМОВОЙ НАЧИНКОЙ В АССОРТИМЕНТЕ 95 Г",
    "price": 17.9,
    "per": "unit",
-   "qty": null,
-   "each": 17.9,
+   "qty": 2,
+   "each": 8.95,
+   "single": 11.9,
    "per_kg": null,
    "old": null,
-   "conf": "medium",
+   "conf": "high",
    "why": [
-    "לא נמצא סוג המחיר (ליחידה/ל-100 גרם)"
+    "מבצע כמות: 2 יחידות ב-17.9"
    ],
    "ocr": null
   },
@@ -2226,13 +2364,14 @@
    "ru": "ГРЕНКИ \"ФИШКА\" В АССОРТИМЕНТЕ 40 Г",
    "price": 10.9,
    "per": "unit",
-   "qty": null,
-   "each": 10.9,
+   "qty": 4,
+   "each": 2.73,
+   "single": 3.9,
    "per_kg": null,
    "old": null,
-   "conf": "medium",
+   "conf": "high",
    "why": [
-    "לא נמצא סוג המחיר (ליחידה/ל-100 גרם)"
+    "מבצע כמות: 4 יחידות ב-10.9"
    ],
    "ocr": null
   },
@@ -2244,6 +2383,7 @@
    "per": "unit",
    "qty": null,
    "each": 59.9,
+   "single": null,
    "per_kg": null,
    "old": 74.9,
    "conf": "high",
@@ -2258,6 +2398,7 @@
    "per": "unit",
    "qty": null,
    "each": 22.9,
+   "single": null,
    "per_kg": null,
    "old": 29.9,
    "conf": "high",
@@ -2272,6 +2413,7 @@
    "per": "unit",
    "qty": null,
    "each": 19.9,
+   "single": null,
    "per_kg": null,
    "old": 27.9,
    "conf": "high",
@@ -2286,6 +2428,7 @@
    "per": "unit",
    "qty": null,
    "each": 17.9,
+   "single": null,
    "per_kg": null,
    "old": 21.9,
    "conf": "high",
@@ -2300,6 +2443,7 @@
    "per": "unit",
    "qty": null,
    "each": 17.9,
+   "single": null,
    "per_kg": null,
    "old": 23.9,
    "conf": "high",
@@ -2314,6 +2458,7 @@
    "per": "unit",
    "qty": null,
    "each": 14.9,
+   "single": null,
    "per_kg": null,
    "old": 19.9,
    "conf": "high",
@@ -2328,6 +2473,7 @@
    "per": "unit",
    "qty": null,
    "each": 14.9,
+   "single": null,
    "per_kg": null,
    "old": null,
    "conf": "high",
@@ -2342,6 +2488,7 @@
    "per": "unit",
    "qty": null,
    "each": 14.9,
+   "single": null,
    "per_kg": null,
    "old": null,
    "conf": "high",
@@ -2356,6 +2503,7 @@
    "per": "unit",
    "qty": null,
    "each": 9.9,
+   "single": null,
    "per_kg": null,
    "old": 11.9,
    "conf": "high",
@@ -2370,6 +2518,7 @@
    "per": "unit",
    "qty": null,
    "each": 9.9,
+   "single": null,
    "per_kg": null,
    "old": 14.9,
    "conf": "high",
@@ -2384,6 +2533,7 @@
    "per": "unit",
    "qty": null,
    "each": 16.9,
+   "single": null,
    "per_kg": null,
    "old": null,
    "conf": "high",
