@@ -2,7 +2,7 @@
 scrape.py — סניף כרמיאל (טיב 010, קשת 015), קטגוריזציה מדויקת
 גישה: HTTPS portal. סינון לפי whitelist מוקפד + blacklist רעש.
 """
-import os, json, gzip, re, traceback
+import os, sys, json, gzip, re, traceback
 import requests, urllib3
 urllib3.disable_warnings(urllib3.exceptions.InsecureRequestWarning)
 import xml.etree.ElementTree as ET
@@ -140,9 +140,29 @@ def list_files(s,t):
     r=s.post(f"{BASE}/file/json/dir",timeout=60,data=d,headers={"Referer":f"{BASE}/file","X-CSRFToken":t or "","X-Requested-With":"XMLHttpRequest"})
     return [row.get("fname","") for row in r.json().get("aaData",[])]
 
+def candidates(files,chain,store):
+    """קבצי PriceFull של הסניף, מהחדש לישן. קבצים שמסתיימים ב-.locked (נעולים/באמצע העלאה בפורטל)
+    באים אחרי הקבצים הרגילים, כי בדצמבר 2026 הפורטל התחיל להציג אותם והם לא קבצי XML תקינים."""
+    def segs(f): return f.replace(".locked","").replace(".gz","").replace(".xml","").split("-")[1:]
+    c=[f for f in files if "PriceFull" in f and chain in f and any(seg==store or seg.lstrip("0")==store.lstrip("0") for seg in segs(f))]
+    key=lambda f: f.replace(".locked","")
+    normal=sorted([f for f in c if not f.endswith(".locked")],key=key,reverse=True)
+    locked=sorted([f for f in c if f.endswith(".locked")],key=key,reverse=True)
+    return normal+locked
+
 def pick(files,chain,store):
-    c=[f for f in files if "PriceFull" in f and chain in f and any(seg==store or seg.lstrip("0")==store.lstrip("0") for seg in f.replace(".gz","").split("-")[1:])]
-    return sorted(c)[-1] if c else None
+    c=candidates(files,chain,store)
+    return c[0] if c else None
+
+def fetch_root(s,tgt):
+    raw=s.get(f"{BASE}/file/d/{tgt}",timeout=120).content
+    try: content=gzip.decompress(raw)
+    except: content=raw
+    try: return ET.fromstring(content)
+    except Exception:
+        try: return ET.fromstring(content.decode("utf-8-sig",errors="ignore"))
+        except Exception as e:
+            raise ValueError(f"{e} | {len(raw)} bytes, starts with {raw[:24]!r}")
 
 def process_chain(key,cfg):
     categorized={c:[] for c in CAT_NAMES}
@@ -153,15 +173,18 @@ def process_chain(key,cfg):
     try:
         t=login(s,cfg["user"],cfg["password"])
         files=list_files(s,t)
-        tgt=pick(files,cfg["chain_id"],cfg["store"])
-        if not tgt:
+        cands=candidates(files,cfg["chain_id"],cfg["store"])
+        if not cands:
             log("  no file"); return categorized,store_label,full
-        log(f"  Using: {tgt}")
-        raw=s.get(f"{BASE}/file/d/{tgt}",timeout=120).content
-        try: content=gzip.decompress(raw)
-        except: content=raw
-        try: root=ET.fromstring(content)
-        except: root=ET.fromstring(content.decode("utf-8-sig",errors="ignore"))
+        log(f"  Candidates (newest first): {cands[:6]}")
+        root=None
+        for tgt in cands[:6]:
+            try:
+                root=fetch_root(s,tgt); log(f"  Using: {tgt}"); break
+            except Exception as e:
+                log(f"  Skipping {tgt}: {e}")
+        if root is None:
+            log("  ERROR: no readable PriceFull file"); return categorized,store_label,full
         sid=root.find(".//StoreID")
         if sid is not None and (sid.text or "").strip(): store_label=sid.text.strip()
         items=root.findall(".//Item")
@@ -210,12 +233,22 @@ def main():
             "stores":{"tivtaam":"010","keshet":"015"},"chains":{}}
     full_result={"updated":result["updated"],"note":"מחירון מלא, סניפי כרמיאל",
                  "fields":["item_code","name","manufacturer","price","unit_price","unit","is_weighted","qty"],"chains":{}}
+    failed=[]
     try:
         for key,cfg in CHAINS.items():
             cats,store,full=process_chain(key,cfg)
+            if not full: failed.append(cfg["name"])
             result["chains"][key]={"name":cfg["name"],"store_id":store,"categories":cats}
             full_result["chains"][key]={"name":cfg["name"],"store_id":store,"items":full}
-    finally:
+    except Exception as e:
+        failed.append(f"crash: {e}")
+    if failed:
+        # לא דורסים נתונים טובים בריקים: שומרים רק את היומן ונכשלים, כדי שלא יהיה commit ולא תישלח התראה
+        log(f"\n❌ No prices for: {', '.join(failed)}. Keeping the previous output files.")
+        with open("output/diagnose_output.txt","w",encoding="utf-8") as f:
+            f.write("\n".join(LOG))
+        sys.exit(1)
+    if True:
         with open("output/prices.json","w",encoding="utf-8") as f:
             json.dump(result,f,ensure_ascii=False,indent=2)
         with open("output/full_prices.json","w",encoding="utf-8") as f:

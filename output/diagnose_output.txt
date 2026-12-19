@@ -1,45 +1,26 @@
 
 ============================================================
 טיב טעם store=010
-  Using: PriceFull7290873255550-000-010-20261219-004004.gz.locked
-  ERROR: syntax error: line 1, column 0
-Traceback (most recent call last):
-  File "/home/runner/work/Supermarket-prices/Supermarket-prices/scrapers/scrape.py", line 163, in process_chain
-    try: root=ET.fromstring(content)
-              ^^^^^^^^^^^^^^^^^^^^^^
-  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/xml/etree/ElementTree.py", line 1350, in XML
-    parser.feed(text)
-xml.etree.ElementTree.ParseError: syntax error: line 1, column 0
-
-During handling of the above exception, another exception occurred:
-
-Traceback (most recent call last):
-  File "/home/runner/work/Supermarket-prices/Supermarket-prices/scrapers/scrape.py", line 164, in process_chain
-    except: root=ET.fromstring(content.decode("utf-8-sig",errors="ignore"))
-                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/xml/etree/ElementTree.py", line 1350, in XML
-    parser.feed(text)
-xml.etree.ElementTree.ParseError: syntax error: line 1, column 0
-
+  Using: PriceFull7290873255550-000-010-20261213-004004.gz
+  Total: 10644 | Categorized: 375 | Full list: 10644
+      הודו: 18
+      בקר: 31
+      פסטרמות: 46
+      נקניקיות: 18
+      נקניקים: 70
+      בשר לבן: 16
+      עוף: 23
+      גבינות: 153
 
 ============================================================
 קשת טעמים store=015
-  Using: PriceFull7290785400000-001-015-20261219-001015.gz.locked
-  ERROR: not well-formed (invalid token): line 1, column 10
-Traceback (most recent call last):
-  File "/home/runner/work/Supermarket-prices/Supermarket-prices/scrapers/scrape.py", line 163, in process_chain
-    try: root=ET.fromstring(content)
-              ^^^^^^^^^^^^^^^^^^^^^^
-  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/xml/etree/ElementTree.py", line 1350, in XML
-    parser.feed(text)
-xml.etree.ElementTree.ParseError: not well-formed (invalid token): line 1, column 8
-
-During handling of the above exception, another exception occurred:
-
-Traceback (most recent call last):
-  File "/home/runner/work/Supermarket-prices/Supermarket-prices/scrapers/scrape.py", line 164, in process_chain
-    except: root=ET.fromstring(content.decode("utf-8-sig",errors="ignore"))
-                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/xml/etree/ElementTree.py", line 1350, in XML
-    parser.feed(text)
-xml.etree.ElementTree.ParseError: not well-formed (invalid token): line 1, column 10
+  Using: PriceFull7290785400000-001-015-20261213-001013.gz
+  Total: 17985 | Categorized: 768 | Full list: 17985
+      הודו: 29
+      בקר: 77
+      פסטרמות: 89
+      נקניקיות: 38
+      נקניקים: 169
+      בשר לבן: 26
+      עוף: 50
+      גבינות: 290

@@ -56,8 +56,11 @@ jobs:
         if: ${{ !inputs.only_mania }}
         run: python scrapers/build_html.py
       - name: Mania flyer (website PDF + OCR)
+        if: ${{ !cancelled() }}
         run: python scrapers/mania.py
       - name: Commit and push results
+        # רץ גם אם טיב טעם/קשת נכשלו: אז נשמרים רק הפלייר של מניה והיומן, והמחירים הקודמים נשארים
+        if: ${{ !cancelled() }}
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
